@@ -69,4 +69,6 @@
     <loc>https://devpars.de/blog/</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url><loc>https://devpars.de/playrelay/</loc></url>
+  <url><loc>https://devpars.de/playrelay/fa/</loc></url>
 </urlset>

@@ -1,0 +1,29 @@
+[data-service-banner][hidden],.service-price [hidden],.sale-ticket[hidden]{display:none!important}
+.service-banner{
+  color:#fff;background:linear-gradient(105deg,#111b1c,#203132 62%,#152427);
+  border-bottom:1px solid #484942;font-size:.86rem;line-height:1.4
+}
+.service-banner .container{display:flex;align-items:center;justify-content:center;gap:.65rem;min-height:41px;padding-block:5px;flex-wrap:wrap}
+.service-banner a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.service-banner strong{color:#fff;font-weight:740}
+.service-promo-label{color:#ebce8f;font-size:.72rem;font-weight:650}
+.sale-ticket{
+  display:inline-grid;place-items:center;box-sizing:border-box;width:31px;height:23px;
+  clip-path:polygon(0 0,100% 0,100% 36%,91% 50%,100% 64%,100% 100%,0 100%,0 64%,9% 50%,0 36%);
+  transform:rotate(-7deg);background:#f0d69d;color:#202725;direction:ltr;
+  font:italic 850 .83rem/1 system-ui,sans-serif;letter-spacing:-.08em
+}
+.service-price{display:inline-flex;align-items:center;gap:.9rem;flex-wrap:wrap;line-height:1.25}
+.service-reference,.service-current{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.15rem}
+.service-reference{padding-inline-end:.85rem;border-inline-end:1px solid #d5ddd9}
+.service-reference [data-regular-label]{font-size:.7rem;font-weight:600;line-height:1.35;color:#4c5f58;letter-spacing:0}
+.service-strike{display:inline-block;position:relative;width:fit-content;text-decoration:none;font-size:1.28rem;font-weight:650;color:#50605b;white-space:nowrap}
+.service-strike::after{content:"";position:absolute;inset-inline:-.08em;top:50%;height:2px;background:#8e5939;border-radius:2px;transform:rotate(-9deg)}
+.service-current [data-payable]{color:#122e29;font-weight:800;white-space:nowrap}
+.service-price .service-price-badge,.price-card .amount .service-price-badge{
+  font-family:inherit;font-size:.72rem;font-weight:650;line-height:1.4;letter-spacing:0;
+  color:#53401f;background:#f8eed6;border:1px solid #e2cf9f;border-radius:.4rem;padding:.2rem .45rem;white-space:nowrap
+}
+#pricing{scroll-margin-top:98px}
+@media(max-width:600px){.service-banner .container{gap:.25rem .5rem}.service-banner [data-event-copy]{display:none}.price-card .service-price{gap:.65rem}}
+@media(forced-colors:active){.service-strike{text-decoration:line-through}.service-strike::after{display:none}}

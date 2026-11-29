@@ -87,7 +87,7 @@
     <div id="written-inquiry" class="lead-card">
       <h2 id="lead-project-title">Was möchten Sie umsetzen?</h2>
       <p>Zwei Sätze reichen für den Einstieg.</p>
-      <form class="lead-form" data-lead-form="" data-subject="DevPars · Projektanfrage" data-recipient="nakhaie@hotmail.com" method="post" aria-labelledby="lead-project-title">
+      <form class="lead-form" data-lead-form="" data-subject="DevPars · Projektanfrage" data-recipient="nakhaie@hotmail.com" data-endpoint="https://devpars-inquiry.arman-nakhaie.workers.dev/api/inquiry" data-sitekey="0x4AAAAAAGYW0ssApYwj3hmP" data-kind="project" data-form-lang="de" method="post" aria-labelledby="lead-project-title">
       <div class="lead-fields">
         <div class="field"><label for="lead-project-brief">Was brauchen Sie?</label>
           <textarea id="lead-project-brief" name="brief" class="textarea" maxlength="1200" rows="4" required="" placeholder="Kurz beschreiben, z. B. neue Website, Änderung an einer bestehenden Seite oder ein konkretes Ziel. Bitte keine Passwörter oder vertraulichen Kundendaten senden."></textarea></div>
@@ -97,13 +97,16 @@
         <details class="lead-phone"><summary>Telefonnummer <span class="lead-optional">(optional)</span></summary>
           <div class="field"><label for="lead-project-phone">Telefonnummer <span class="lead-optional">(optional)</span></label>
       <input id="lead-project-phone" name="phone" class="input" type="tel" dir="auto" autocomplete="tel" maxlength="40" placeholder="Nur angeben, falls Sie einen Rückruf wünschen"></div></details>
+        <div class="lead-hp" aria-hidden="true"><label for="lead-project-company">Firma</label>
+          <input id="lead-project-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
       </div>
-      <p class="lead-draft-hint">Der Button öffnet einen Entwurf in Ihrem E-Mail-Programm.</p>
+      <div class="lead-captcha" data-lead-captcha=""></div>
+      <p class="lead-draft-hint">Die Anfrage wird direkt an mich gesendet – ein E-Mail-Programm ist nicht nötig.</p>
       <button class="btn lead-submit" type="submit" disabled="">Preis &amp; Lieferzeit schriftlich anfragen</button>
       <p class="lead-privacy">Mit dem Absenden verarbeiten wir Ihre Angaben ausschließlich zur Beantwortung Ihrer Anfrage – eine Anfrage ist noch keine verbindliche Bestellung. Details stehen in der <a href="./datenschutz.html">Datenschutzerklärung</a> und im <a href="./impressum.html">Impressum</a>.</p>
       <div class="lead-result" hidden="">
-        <p role="status" data-lead-status="" data-message="Bitte senden Sie den Entwurf in Ihrem E-Mail-Programm ab. Nach dem Versand prüfen wir Ihr Vorhaben und melden uns zeitnah schriftlich mit einer klaren Einschätzung zu Preis und Lieferzeit an Ihre E-Mail-Adresse. Mit dieser Anfrage kommt noch kein kostenpflichtiger Auftrag zustande."></p>
-        <a class="lead-retry">Entwurf erneut öffnen</a>
+        <p role="status" data-lead-status="" data-message="Danke – Ihre Anfrage ist angekommen. Wir prüfen Ihr Vorhaben und melden uns zeitnah schriftlich mit einer klaren Einschätzung zu Preis und Lieferzeit an Ihre E-Mail-Adresse. Mit dieser Anfrage kommt noch kein kostenpflichtiger Auftrag zustande." data-sending="Wird gesendet …" data-duplicate="Ihre Anfrage ist bereits angekommen. Wir melden uns per E-Mail." data-limit="Von Ihrem Anschluss wurden heute schon mehrere Anfragen gesendet. Bitte versuchen Sie es morgen erneut oder schreiben Sie per E-Mail." data-captcha="Bitte schließen Sie die kurze Sicherheitsprüfung über dem Button ab." data-invalid="Bitte prüfen Sie Website-Link und E-Mail-Adresse." data-error="Das Senden hat nicht geklappt. Sie können die Anfrage stattdessen per E-Mail schicken."></p>
+        <a class="lead-retry" hidden="">Stattdessen per E-Mail senden</a>
       </div>
       <noscript><p>Sie können mir Ihre Angaben direkt per E-Mail schicken. <a href="mailto:nakhaie@hotmail.com">nakhaie@hotmail.com</a></p></noscript>
     </form>
@@ -115,7 +118,7 @@
         <h2 id="lead-audit-title">Website-Link senden – 3 konkrete Vorschläge für mehr Anfragen erhalten</h2>
         <p>Schicken Sie einfach den Link zu Ihrer Firmen-Website und Ihre E-Mail-Adresse – ein Telefonat ist nicht nötig. Innerhalb von 2 Werktagen erhalten Sie 3 konkrete Änderungsvorschläge schriftlich: wo Besucher abspringen, was auf dem Smartphone unklar wirkt und wie Kunden Sie schneller um ein Angebot bitten können.</p>
         <p class="lead-audit-scope">Die Prüfung deckt ausschließlich diese schriftliche Ersteinschätzung ab; eine spätere Umsetzung der Vorschläge wird getrennt vereinbart und gesondert berechnet.</p>
-        <form class="lead-form" data-lead-form="" data-subject="DevPars · Schriftlicher Website-Check" data-recipient="nakhaie@hotmail.com" method="post" aria-labelledby="lead-audit-title">
+        <form class="lead-form" data-lead-form="" data-subject="DevPars · Schriftlicher Website-Check" data-recipient="nakhaie@hotmail.com" data-endpoint="https://devpars-inquiry.arman-nakhaie.workers.dev/api/inquiry" data-sitekey="0x4AAAAAAGYW0ssApYwj3hmP" data-kind="audit" data-form-lang="de" method="post" aria-labelledby="lead-audit-title">
       <div class="lead-fields">
 
         <div class="lead-field-pair"><div class="field"><label for="lead-audit-website">Website-Link Ihrer Firma *</label>
@@ -124,13 +127,16 @@
         <details class="lead-phone"><summary>Telefonnummer <span class="lead-optional">(optional)</span></summary>
           <div class="field"><label for="lead-audit-phone">Telefonnummer <span class="lead-optional">(optional)</span></label>
       <input id="lead-audit-phone" name="phone" class="input" type="tel" dir="auto" autocomplete="tel" maxlength="40" placeholder="Nur angeben, falls Sie einen Rückruf wünschen"></div></details>
+        <div class="lead-hp" aria-hidden="true"><label for="lead-audit-company">Firma</label>
+          <input id="lead-audit-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
       </div>
-      <p class="lead-draft-hint">Der Button öffnet einen Entwurf in Ihrem E-Mail-Programm.</p>
+      <div class="lead-captcha" data-lead-captcha=""></div>
+      <p class="lead-draft-hint">Die Anfrage wird direkt an mich gesendet – ein E-Mail-Programm ist nicht nötig.</p>
       <button class="btn lead-submit" type="submit" disabled="">3 Vorschläge schriftlich anfordern</button>
-      <p class="lead-privacy">Kostenlose Ersteinschätzung ohne Beauftragung. Verarbeitung nur zur Antwort auf Ihre Anfrage – siehe <a href="./datenschutz.html">Datenschutzerklärung</a> &amp; <a href="./impressum.html">Impressum</a>.</p>
+      <p class="lead-privacy">Kostenlose Ersteinschätzung ohne Beauftragung, einmal pro Website. Verarbeitung nur zur Antwort auf Ihre Anfrage – siehe <a href="./datenschutz.html">Datenschutzerklärung</a> &amp; <a href="./impressum.html">Impressum</a>.</p>
       <div class="lead-result" hidden="">
-        <p role="status" data-lead-status="" data-message="Bitte senden Sie den Entwurf in Ihrem E-Mail-Programm ab. Nach dem Versand erhalten Sie die 3 schriftlichen Vorschläge innerhalb von 2 Werktagen per E-Mail. Eine Verpflichtung zur Beauftragung entsteht dadurch nicht."></p>
-        <a class="lead-retry">Entwurf erneut öffnen</a>
+        <p role="status" data-lead-status="" data-message="Danke – Ihre Anfrage ist angekommen. Sie erhalten die 3 schriftlichen Vorschläge innerhalb von 2 Werktagen per E-Mail. Eine Verpflichtung zur Beauftragung entsteht dadurch nicht." data-sending="Wird gesendet …" data-duplicate="Für diese Website oder E-Mail-Adresse wurde bereits ein kostenloser Check angefordert. Die Antwort kommt per E-Mail." data-limit="Von Ihrem Anschluss wurden heute schon mehrere Anfragen gesendet. Bitte versuchen Sie es morgen erneut oder schreiben Sie per E-Mail." data-captcha="Bitte schließen Sie die kurze Sicherheitsprüfung über dem Button ab." data-invalid="Bitte prüfen Sie Website-Link und E-Mail-Adresse." data-error="Das Senden hat nicht geklappt. Sie können die Anfrage stattdessen per E-Mail schicken."></p>
+        <a class="lead-retry" hidden="">Stattdessen per E-Mail senden</a>
       </div>
       <noscript><p>Sie können mir Ihre Angaben direkt per E-Mail schicken. <a href="mailto:nakhaie@hotmail.com">nakhaie@hotmail.com</a></p></noscript>
     </form>

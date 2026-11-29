@@ -87,7 +87,7 @@
     <div id="written-inquiry" class="lead-card">
       <h2 id="lead-project-title">درخواست پروژه</h2>
       <p>برای شروع دو جمله کافی است.</p>
-      <form class="lead-form" data-lead-form="" data-subject="دوپارس · درخواست پروژه" data-recipient="nakhaie@hotmail.com" method="post" aria-labelledby="lead-project-title">
+      <form class="lead-form" data-lead-form="" data-subject="دوپارس · درخواست پروژه" data-recipient="nakhaie@hotmail.com" data-endpoint="https://devpars-inquiry.arman-nakhaie.workers.dev/api/inquiry" data-sitekey="0x4AAAAAAGYW0ssApYwj3hmP" data-kind="project" data-form-lang="fa" method="post" aria-labelledby="lead-project-title">
       <div class="lead-fields">
         <div class="field"><label for="lead-project-brief">چه چیزی لازم دارید؟</label>
           <textarea id="lead-project-brief" name="brief" class="textarea" maxlength="1200" rows="4" required="" placeholder="توضیح کوتاه بنویسید؛ مثلاً سایت جدید، اصلاح یک صفحه فعلی یا یک هدف مشخص. لطفاً رمز عبور یا اطلاعات محرمانه مشتریان را نفرستید."></textarea></div>
@@ -97,13 +97,16 @@
         <details class="lead-phone"><summary>شماره تماس <span class="lead-optional">(اختیاری)</span></summary>
           <div class="field"><label for="lead-project-phone">شماره تماس <span class="lead-optional">(اختیاری)</span></label>
       <input id="lead-project-phone" name="phone" class="input" type="tel" dir="auto" autocomplete="tel" maxlength="40" placeholder="فقط در صورتی وارد کنید که تماس تلفنی را ترجیح می‌دهید."></div></details>
+        <div class="lead-hp" aria-hidden="true"><label for="lead-project-company">Firma</label>
+          <input id="lead-project-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
       </div>
-      <p class="lead-draft-hint">این دکمه پیش‌نویس درخواست را در برنامهٔ ایمیل شما باز می‌کند.</p>
+      <div class="lead-captcha" data-lead-captcha=""></div>
+      <p class="lead-draft-hint">درخواست مستقیم برای من فرستاده می‌شود؛ برنامهٔ ایمیل لازم نیست.</p>
       <button class="btn lead-submit" type="submit" disabled="">درخواست کتبی قیمت و زمان تحویل</button>
       <p class="lead-privacy">با ارسال فرم، اطلاعات شما فقط برای پاسخ به همین درخواست پردازش می‌شود؛ ارسال درخواست به معنی سفارش قطعی نیست. جزئیات در <a href="../datenschutz.html">حریم خصوصی</a> و <a href="../impressum.html">Impressum</a>.</p>
       <div class="lead-result" hidden="">
-        <p role="status" data-lead-status="" data-message="پیش‌نویس را در برنامهٔ ایمیل خود بفرستید. پس از ارسال ایمیل، نیازتان را بررسی می‌کنیم و در اولین فرصت برآورد روشن قیمت و زمان تحویل را کتبی به ایمیلتان می‌فرستیم. این ارسال هنوز به معنی ثبت سفارش نیست."></p>
-        <a class="lead-retry">باز کردن دوبارهٔ پیش‌نویس</a>
+        <p role="status" data-lead-status="" data-message="ممنون — درخواست شما رسید. نیازتان را بررسی می‌کنیم و در اولین فرصت برآورد روشن قیمت و زمان تحویل را کتبی به ایمیلتان می‌فرستیم. این ارسال هنوز به معنی ثبت سفارش نیست." data-sending="در حال ارسال…" data-duplicate="درخواست شما قبلاً رسیده است. با ایمیل پاسخ می‌دهیم." data-limit="امروز از اتصال شما چند درخواست فرستاده شده است. لطفاً فردا دوباره امتحان کنید یا ایمیل بزنید." data-captcha="لطفاً بررسی امنیتی کوتاه بالای دکمه را کامل کنید." data-invalid="لطفاً لینک سایت و ایمیل را بررسی کنید." data-error="ارسال انجام نشد. می‌توانید درخواست را با ایمیل بفرستید."></p>
+        <a class="lead-retry" hidden="">به‌جای آن با ایمیل بفرستید</a>
       </div>
       <noscript><p>می‌توانید درخواستتان را مستقیم ایمیل کنید. <a href="mailto:nakhaie@hotmail.com">nakhaie@hotmail.com</a></p></noscript>
     </form>
@@ -115,7 +118,7 @@
         <h2 id="lead-audit-title">لینک سایت شرکت را بفرستید — ۳ پیشنهاد مشخص برای افزایش درخواست مشتری بگیرید</h2>
         <p>کافی است آدرس سایت شرکت و ایمیل خودتان را بفرستید؛ نیازی به تماس تلفنی نیست. تا ۲ روز کاری، ۳ تغییر مشخص را به‌صورت کتبی دریافت می‌کنید: کجا بازدیدکننده صفحه را ترک می‌کند، چه بخشی روی موبایل نامفهوم است و چطور مشتری راحت‌تر استعلام قیمت بفرستد.</p>
         <p class="lead-audit-scope">این بررسی فقط شامل همین ارزیابی کتبی اولیه است؛ اجرای تغییرات روی سایت در صورت تمایل، جداگانه توافق و قیمت‌گذاری می‌شود.</p>
-        <form class="lead-form" data-lead-form="" data-subject="دوپارس · بررسی کتبی وب‌سایت" data-recipient="nakhaie@hotmail.com" method="post" aria-labelledby="lead-audit-title">
+        <form class="lead-form" data-lead-form="" data-subject="دوپارس · بررسی کتبی وب‌سایت" data-recipient="nakhaie@hotmail.com" data-endpoint="https://devpars-inquiry.arman-nakhaie.workers.dev/api/inquiry" data-sitekey="0x4AAAAAAGYW0ssApYwj3hmP" data-kind="audit" data-form-lang="fa" method="post" aria-labelledby="lead-audit-title">
       <div class="lead-fields">
 
         <div class="lead-field-pair"><div class="field"><label for="lead-audit-website">لینک سایت شرکت (الزامی)</label>
@@ -124,13 +127,16 @@
         <details class="lead-phone"><summary>شماره تماس <span class="lead-optional">(اختیاری)</span></summary>
           <div class="field"><label for="lead-audit-phone">شماره تماس <span class="lead-optional">(اختیاری)</span></label>
       <input id="lead-audit-phone" name="phone" class="input" type="tel" dir="auto" autocomplete="tel" maxlength="40" placeholder="فقط در صورتی وارد کنید که تماس تلفنی را ترجیح می‌دهید."></div></details>
+        <div class="lead-hp" aria-hidden="true"><label for="lead-audit-company">Firma</label>
+          <input id="lead-audit-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
       </div>
-      <p class="lead-draft-hint">این دکمه پیش‌نویس درخواست را در برنامهٔ ایمیل شما باز می‌کند.</p>
+      <div class="lead-captcha" data-lead-captcha=""></div>
+      <p class="lead-draft-hint">درخواست مستقیم برای من فرستاده می‌شود؛ برنامهٔ ایمیل لازم نیست.</p>
       <button class="btn lead-submit" type="submit" disabled="">درخواست کتبی ۳ پیشنهاد</button>
-      <p class="lead-privacy">این ارزیابی اولیه رایگان و بدون تعهد است. از اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌کنیم. جزئیات در <a href="../datenschutz.html">حریم خصوصی</a> و <a href="../impressum.html">Impressum</a>.</p>
+      <p class="lead-privacy">این ارزیابی اولیه رایگان و بدون تعهد است و برای هر سایت یک بار انجام می‌شود. از اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌کنیم. جزئیات در <a href="../datenschutz.html">حریم خصوصی</a> و <a href="../impressum.html">Impressum</a>.</p>
       <div class="lead-result" hidden="">
-        <p role="status" data-lead-status="" data-message="پیش‌نویس را در برنامهٔ ایمیل خود بفرستید. پس از ارسال ایمیل، ۳ پیشنهاد کتبی را ظرف ۲ روز کاری دریافت می‌کنید. با این درخواست تعهدی برای سفارش ایجاد نمی‌شود."></p>
-        <a class="lead-retry">باز کردن دوبارهٔ پیش‌نویس</a>
+        <p role="status" data-lead-status="" data-message="ممنون — درخواست شما رسید. ۳ پیشنهاد کتبی را ظرف ۲ روز کاری با ایمیل دریافت می‌کنید. با این درخواست تعهدی برای سفارش ایجاد نمی‌شود." data-sending="در حال ارسال…" data-duplicate="برای این سایت یا این ایمیل قبلاً بررسی رایگان درخواست شده است. پاسخ با ایمیل می‌رسد." data-limit="امروز از اتصال شما چند درخواست فرستاده شده است. لطفاً فردا دوباره امتحان کنید یا ایمیل بزنید." data-captcha="لطفاً بررسی امنیتی کوتاه بالای دکمه را کامل کنید." data-invalid="لطفاً لینک سایت و ایمیل را بررسی کنید." data-error="ارسال انجام نشد. می‌توانید درخواست را با ایمیل بفرستید."></p>
+        <a class="lead-retry" hidden="">به‌جای آن با ایمیل بفرستید</a>
       </div>
       <noscript><p>می‌توانید درخواستتان را مستقیم ایمیل کنید. <a href="mailto:nakhaie@hotmail.com">nakhaie@hotmail.com</a></p></noscript>
     </form>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>خدمات — روال آلمان</title>
+  <meta name="description" content="خدمات رایگان فعلی روال آلمان و بخش‌های به‌زودی برای کمک در کارهای اداری و نامه‌های آلمانی">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-root="../" data-page="services">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="../" aria-label="خانه‌ی روال آلمان">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="#0B6E69"/>
+          <path d="M7.5 16.5V11C7.5 8.51 9.51 6.5 12 6.5C14.49 6.5 16.5 8.51 16.5 11V16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="12" r="2" fill="#F59E0B"/>
+        </svg>
+        <span>روال آلمان</span>
+      </a>
+      <nav class="top-nav" aria-label="منوی اصلی">
+        <a href="../news/">امروز</a>
+        <a href="../#guides">راهنماها</a>
+        <a href="../letters/">قالب نامه‌ها</a>
+        <a href="./" aria-current="page">خدمات</a>
+        <a href="../ads/">تبلیغ</a>
+        <a href="../#wortak">ورتک</a>
+      </nav>
+      <div class="header-actions">
+        <button id="saved-toggle" class="saved-toggle-btn" type="button" aria-label="ذخیره‌شده‌ها">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <span id="saved-count-badge" class="saved-count-badge" hidden>۰</span>
+        </button>
+        <a class="header-follow-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>دنبال کردن در اینستاگرام</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section id="saved-panel" class="saved-panel" aria-label="راهنماهای ذخیره‌شده" hidden>
+      <div class="saved-panel-head">
+        <h2 class="saved-panel-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z"/>
+          </svg>
+          <span>ذخیره‌شده‌ها</span>
+        </h2>
+        <button id="saved-close-btn" class="saved-close-btn" type="button">بستن</button>
+      </div>
+      <ul id="saved-list" class="saved-list"></ul>
+      <p id="saved-empty" class="saved-empty">هنوز راهنمایی ذخیره نکردی. دکمه‌ی «ذخیره» روی هر راهنما رو بزن تا این‌جا بمونه.</p>
+    </section>
+
+    <nav class="crumb" aria-label="مسیر صفحه">
+      <a href="../">خانه</a>
+      <span aria-hidden="true">‹</span>
+      <span>خدمات</span>
+    </nav>
+
+    <section class="editorial-hero" aria-label="معرفی خدمات">
+      <span class="editorial-eyebrow">خدمات روال آلمان</span>
+      <h1>چی الان رایگانه و چی به‌زودی میاد؟</h1>
+      <p>همه‌ی راهنماها، خبرهای صبح و جواب‌های کوتاه تو دایرکت همین الان بدون هیچ هزینه‌ای در دسترسه. برای کمک‌های اختصاصی‌تر هم فعلا هیچ فرمی این‌جا نیست و فقط از راه دایرکت اینستاگرام در ارتباطیم.</p>
+    </section>
+
+    <section class="guide-block" aria-label="خدمات رایگان فعلی">
+      <h2>الان رایگانه</h2>
+      <div class="cards-stack three-col">
+        <div class="feature-card">
+          <div class="feature-head">
+            <h3>راهنماهای بررسی‌شده</h3>
+            <span class="status-chip free">رایگان</span>
+          </div>
+          <p>توضیح ساده و خودمونی موضوع‌های اداری و روزمره‌ی آلمان با قدم‌های روشن، <a href="../letters/">قالب نامه‌ی آلمانی قابل کپی</a> و لینک منبع رسمی.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-head">
+            <h3>خبرهای صبح هر روز</h3>
+            <span class="status-chip free">رایگان</span>
+          </div>
+          <p>هر روز سه خبر مهم برای زندگی تو آلمان با خلاصه‌ی کوتاه، لینک منبع اصلی، ریل همون روز و آرشیو روزانه.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-head">
+            <h3>پاسخ در دایرکت</h3>
+            <span class="status-chip free">رایگان</span>
+          </div>
+          <p>اگه سوال کوتاهی درباره‌ی یکی از راهنماها داری یا دنبال موضوع مشخصی می‌گردی، تو دایرکت اینستاگرام پیام بده تا راهنمایی بشی.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-block" aria-label="بخش‌های به‌زودی">
+      <h2>به‌زودی</h2>
+      <div class="cards-stack two-col">
+        <div class="feature-card soon">
+          <div class="feature-head">
+            <h3>بررسی نامه‌ی آلمانی</h3>
+            <span class="status-chip soon">به‌زودی</span>
+          </div>
+          <p>خواندن و توضیح ساده‌ی نامه‌های اداری و قراردادهای آلمانی که برات اومده تا قبل از تصمیم گرفتن دقیق بدونی چی خواستن و چه مهلتی داری.</p>
+        </div>
+
+        <div class="feature-card soon">
+          <div class="feature-head">
+            <h3>نوشتن نامه‌ی پاسخ</h3>
+            <span class="status-chip soon">به‌زودی</span>
+          </div>
+          <p>آماده‌کردن متن آلمانی مرتب و محترمانه برای جواب دادن به نامه‌ی اداره، صاحبخونه، بانک یا شرکت‌ها بر اساس اطلاعات واقعی پرونده‌ت.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OWN_START --><section id="own" class="own-work" aria-label="کارهای دیگه‌ی ما">
+      <div class="own-head"><h2>کارهای دیگه‌ی ما</h2><span class="ad-badge">تبلیغ</span></div>
+      <div class="own-grid">
+        <article class="own-card">
+          <h3>برای کارت سایت می‌خوای؟</h3>
+          <p>سایت و نرم‌افزار می‌سازیم. تو فارسی توضیح می‌دی، متن آلمانیش رو ما می‌نویسیم. این طرح‌های نمونه رو باز کن و ببین:</p>
+          <ul class="own-shots" tabindex="0" aria-label="طرح‌های نمونه"><li><a href="https://devpars.de/demos/oliva/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-oliva.webp" alt="طرح نمونه‌ی سایت، رستوران" width="640" height="422" loading="lazy"><span>رستوران</span></a></li><li><a href="https://devpars.de/demos/werkraum/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-werkraum.webp" alt="طرح نمونه‌ی سایت، خدمات فنی" width="640" height="422" loading="lazy"><span>خدمات فنی</span></a></li><li><a href="https://devpars.de/demos/sera/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-sera.webp" alt="طرح نمونه‌ی سایت، سالن زیبایی" width="640" height="422" loading="lazy"><span>سالن زیبایی</span></a></li><li><a href="https://devpars.de/demos/aura/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-aura.webp" alt="طرح نمونه‌ی سایت، فروش محصول" width="640" height="422" loading="lazy"><span>فروش محصول</span></a></li><li><a href="https://devpars.de/demos/monolith/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-monolith.webp" alt="طرح نمونه‌ی سایت، معماری" width="640" height="422" loading="lazy"><span>معماری</span></a></li><li><a href="https://devpars.de/demos/flowspace/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-flowspace.webp" alt="طرح نمونه‌ی سایت، نرم‌افزار" width="640" height="422" loading="lazy"><span>نرم‌افزار</span></a></li><li><a href="https://devpars.de/demos/orbit/" target="_blank" rel="noopener noreferrer"><img src="../assets/img/design-orbit.webp" alt="طرح نمونه‌ی سایت، سه‌بعدی" width="640" height="422" loading="lazy"><span>سه‌بعدی</span></a></li></ul>
+          <a class="own-btn" href="https://devpars.de/fa/" target="_blank" rel="noopener noreferrer">قیمت و سفارش سایت ‹</a>
+        </article>
+        <article class="own-card own-app">
+          <div class="own-app-top"><img src="../assets/img/avaye-jan.webp" alt="آیکون اپ آوای جان" width="64" height="64" loading="lazy"><h3>آوای جان، سازهای ایرانی تو گوشیت</h3></div>
+          <p>سنتور، سه‌تار، تار، کمانچه، نی، عود، دف، تنبک و پیانو. هفته‌ی اول همه‌اش رایگانه، بعدش پیانو، سنتور و دف رایگان می‌مونن. برای اندروید.</p>
+          <a class="own-btn" href="https://play.google.com/store/apps/details?id=com.arman.avayejan" target="_blank" rel="noopener noreferrer">گرفتن از گوگل‌پلی ‹</a>
+        </article>
+      </div>
+    </section><!-- OWN_END -->
+
+    <section class="dm-cta-card" aria-label="تماس مستقیم در دایرکت">
+      <h2>سوالی داری یا می‌خوای از زمان شروع باخبر بشی؟</h2>
+      <p>این‌جا هیچ پرداخت، ثبت‌نام یا فرم دریافت اطلاعات نداریم. تنها راه تماس برای هماهنگی یا پرسیدن سوال، دایرکت صفحه‌ی روال آلمان در اینستاگرامه.</p>
+      <a class="dm-primary-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+          <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+          <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+        </svg>
+        <span>پیام در دایرکت اینستاگرام</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <p class="footer-brand">روال آلمان</p>
+      <p class="footer-tag">راهنمای جمع‌وجور و خودمونی کارهای اداری، نامه‌ها و قانون زندگی روزمره در آلمان به زبان فارسی.</p>
+      <p class="footer-contact-title">تماس با ما</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">پیام در دایرکت اینستاگرام</a>
+        <a href="https://www.youtube.com/@wortakde" target="_blank" rel="noopener noreferrer">کانال یوتیوب ورتک</a>
+        <a href="https://t.me/WoerterErinnerung" target="_blank" rel="noopener noreferrer">کانال تلگرام ورتک</a>
+      </div>
+      <p class="footer-legal"><a href="../impressum/" lang="de">Impressum</a><a href="../datenschutz/" lang="de">Datenschutz</a></p>
+    </div>
+  </footer>
+
+  <div class="sticky-follow-bar">
+    <a class="follow-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+      </svg>
+      <span>دنبال کردن روال آلمان در اینستاگرام</span>
+    </a>
+  </div>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>روال آلمان — راهنمای ساده و خودمونی قانون و زندگی در آلمان</title>
+  <meta name="description" content="قانون و کارهای اداری آلمان، ساده و خودمونی به فارسی همراه خبرهای صبح، نمونه‌نامه، خدمات و ورتک">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-root="./" data-page="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="./" aria-label="خانه‌ی روال آلمان">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="#0B6E69"/>
+          <path d="M7.5 16.5V11C7.5 8.51 9.51 6.5 12 6.5C14.49 6.5 16.5 8.51 16.5 11V16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="12" r="2" fill="#F59E0B"/>
+        </svg>
+        <span>روال آلمان</span>
+      </a>
+      <nav class="top-nav" aria-label="منوی اصلی">
+        <a href="news/">امروز</a>
+        <a href="#guides">راهنماها</a>
+        <a href="letters/">قالب نامه‌ها</a>
+        <a href="services/">خدمات</a>
+        <a href="ads/">تبلیغ</a>
+        <a href="#wortak">ورتک</a>
+      </nav>
+      <div class="header-actions">
+        <button id="saved-toggle" class="saved-toggle-btn" type="button" aria-label="ذخیره‌شده‌ها">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <span id="saved-count-badge" class="saved-count-badge" hidden>۰</span>
+        </button>
+        <a class="header-follow-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>دنبال کردن در اینستاگرام</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap home-main">
+    <section id="saved-panel" class="saved-panel" aria-label="راهنماهای ذخیره‌شده" hidden>
+      <div class="saved-panel-head">
+        <h2 class="saved-panel-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z"/>
+          </svg>
+          <span>ذخیره‌شده‌ها</span>
+        </h2>
+        <button id="saved-close-btn" class="saved-close-btn" type="button">بستن</button>
+      </div>
+      <ul id="saved-list" class="saved-list"></ul>
+      <p id="saved-empty" class="saved-empty">هنوز راهنمایی ذخیره نکردی. دکمه‌ی «ذخیره» روی هر راهنما رو بزن تا این‌جا بمونه.</p>
+    </section>
+
+    <section class="home-top-grid" aria-label="معرفی و خبرهای امروز">
+      <div class="hero-block">
+        <h1 class="promise-line">قانون و کارهای اداری آلمان، <span class="hero-accent">ساده و خودمونی</span> به فارسی</h1>
+        <p class="hero-sub">جواب کوتاه، قدم‌به‌قدم، نمونه‌نامه‌ی آلمانی آماده و لینک منبع رسمی، همه‌ش یه جا.</p>
+        <div class="search-wrap" role="search">
+          <label class="sr-only" for="search-input">جست‌وجو در راهنماها و نامه‌ها</label>
+          <svg class="search-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            autocomplete="off"
+            placeholder="جست‌وجو: ودیعه، حساب پایه، گربه، باشگاه"
+            aria-label="جست‌وجو بر اساس عنوان یا برچسب">
+          <button id="search-clear" class="search-clear" type="button" aria-label="پاک کردن جست‌وجو">×</button>
+        </div>
+      </div>
+
+      <section id="today" class="today-card" aria-label="سه خبر کوتاه امروز">
+        <!-- TODAY_NEWS_START -->
+        <div class="today-head">
+          <span class="today-badge">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>امروز تو آلمان</span>
+          </span>
+          <span class="today-head-left">
+            <span class="today-date">چهارشنبه ۲۳ دسامبر ۲۰۲۶</span>
+            <a class="today-more-link" href="news/">مشروح و آرشیو</a>
+          </span>
+        </div>
+        <div class="today-body">
+          <ul class="today-list">
+            <li>
+              <a class="today-story-link" href="news/#story-1">
+                <span class="today-bullet" aria-hidden="true"></span>
+                <span class="news-title">نفقه‌ی بچه‌ها از اول ژانویه بیشتر می‌شه</span>
+                <span class="news-src">دادگاه عالی دوسلدورف</span>
+              </a>
+            </li>
+            <li>
+              <a class="today-story-link" href="news/#story-2">
+                <span class="today-bullet" aria-hidden="true"></span>
+                <span class="news-title">لندن: ۹ و ۴ سال زندان برای کمک به اطلاعات ایران</span>
+                <span class="news-src">پرس اسوسیشن</span>
+              </a>
+            </li>
+            <li>
+              <a class="today-story-link" href="news/#story-3">
+                <span class="today-bullet" aria-hidden="true"></span>
+                <span class="news-title">آزمایش‌های پولی مطب‌ها رفت تو بوندستاگ</span>
+                <span class="news-src">بوندستاگ</span>
+              </a>
+            </li>
+          </ul>
+          <a class="today-reel-thumb-link" href="news/" aria-label="مشاهده‌ی ریل و مشروح خبرهای امروز">
+            <img src="assets/img/news-2026-12-23.jpg" alt="کاور ریل خبرهای چهارشنبه ۲۳ دسامبر ۲۰۲۶" width="540" height="960">
+            <span class="mini-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+        <!-- TODAY_NEWS_END -->
+      </section>
+    </section>
+
+    <section class="topics-section" aria-label="شیش مسیر زندگی در آلمان">
+      <div class="section-label-row">
+        <h2 class="section-label">توی کدوم موقعیتی؟</h2>
+      </div>
+      <div class="tiles-grid">
+        <button class="life-tile" type="button" data-cat="تازه رسیده‌ام" data-topic="fresh" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21s6-5.6 6-11a6 6 0 10-12 0c0 5.4 6 11 6 11z" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="10" r="2.2" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="tile-title">تازه رسیده‌ام</span>
+          </span>
+          <span class="tile-cue">حساب پایه، وقت بیشتر از اداره</span>
+        </button>
+
+        <button class="life-tile" type="button" data-cat="خانه و اجاره" data-topic="home" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="tile-title">خانه و اجاره</span>
+          </span>
+          <span class="tile-cue">ودیعه، خرابی، قبض جانبی، حیوان خانگی</span>
+        </button>
+
+        <button class="life-tile" type="button" data-cat="کار و پول و مالیات" data-topic="work" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </span>
+            <span class="tile-title">کار و پول و مالیات</span>
+          </span>
+          <span class="tile-cue">گواهی کار، اعتراض به اداره، قسط</span>
+        </button>
+
+        <button class="life-tile" type="button" data-cat="خانواده و بچه" data-topic="family" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="16.5" cy="9.5" r="2.2" stroke="currentColor" stroke-width="2"/>
+                <path d="M3.5 19c.5-3.2 2.8-5 5.5-5s5 1.8 5.5 5M14 19c.4-2.2 1.8-3.5 3.8-3.5 1.8 0 3 1.3 3.4 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="tile-title">خانواده و بچه</span>
+          </span>
+          <span class="tile-cue">دعوت پدر و مادر</span>
+        </button>
+
+        <button class="life-tile" type="button" data-cat="ایران و افغانستان" data-topic="iran" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="3" width="16" height="18" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="11" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8.5 17.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="tile-title">ایران و افغانستان</span>
+          </span>
+          <span class="tile-cue">دعوت‌نامه، ویزای دیدار</span>
+        </button>
+
+        <button class="life-tile" type="button" data-cat="خرید و حق مصرف‌کننده" data-topic="shop" aria-pressed="false">
+          <span class="tile-top">
+            <span class="tile-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <path d="M6 8h12l-1 12H7L6 8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </span>
+            <span class="tile-title">خرید و حق مصرف‌کننده</span>
+          </span>
+          <span class="tile-cue">برگردوندن پول، خرید اینترنتی، فسخ قرارداد</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- LETTERS_START -->
+    <section id="letters" class="letters-section" aria-label="قالب نامه‌ها">
+      <div class="guides-bar">
+        <h2 class="guides-heading">قالب نامه‌ها</h2>
+        <a class="filter-pill lt-allpill" href="letters/">همه‌ی ۱۳ نامه ‹</a>
+      </div>
+      <p class="lt-lead">نامه‌ی آلمانی آماده. اسمت رو بنویس، خودش پر می‌شه.</p>
+      <div class="lt-grid">
+        <a class="lt-card" data-topic="work" data-category="کار و پول و مالیات" data-title="اعتراض به نامه‌ی اداره" data-de="Widerspruch gegen Bescheid" data-tags="اعتراض نامه اداره جاب‌سنتر بیمه کمک‌هزینه رد شدن حکم" href="letters/widerspruch-bescheid/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">اعتراض به نامه‌ی اداره</span><bdi lang="de" class="lt-de">Widerspruch gegen Bescheid</bdi></span><span class="lt-chip">یک ماه</span></a>
+        <a class="lt-card" data-topic="home" data-category="خانه و اجاره" data-title="پس گرفتن ودیعه‌ی خونه" data-de="Rückzahlung der Kaution" data-tags="ودیعه کاوتسیون پول پیش پس گرفتن صاحبخونه خونه قبلی" href="letters/kaution-zurueck/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">پس گرفتن ودیعه‌ی خونه</span><bdi lang="de" class="lt-de">Rückzahlung der Kaution</bdi></span><span class="lt-chip">روز ثابت نداره</span></a>
+        <a class="lt-card" data-topic="shop" data-category="خرید و حق مصرف‌کننده" data-title="فسخ قرارداد باشگاه، موبایل و اینترنت" data-de="Kündigung eines Vertrags" data-tags="فسخ قرارداد باشگاه موبایل اینترنت اشتراک لغو" href="letters/vertrag-kuendigen/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">فسخ قرارداد باشگاه، موبایل و اینترنت</span><bdi lang="de" class="lt-de">Kündigung eines Vertrags</bdi></span><span class="lt-chip">یک ماه</span></a>
+        <a class="lt-card" data-topic="home" data-category="خانه و اجاره" data-title="فسخ قرارداد خونه" data-de="Kündigung Mietvertrag" data-tags="فسخ اجاره خونه بلند شدن تخلیه قرارداد صاحبخونه" href="letters/wohnung-kuendigen/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">فسخ قرارداد خونه</span><bdi lang="de" class="lt-de">Kündigung Mietvertrag</bdi></span><span class="lt-chip">سومین روز کاری ماه</span></a>
+        <a class="lt-card" data-topic="home" data-category="خانه و اجاره" data-title="دیدن فاکتورهای قبض جانبی" data-de="Belegeinsicht Nebenkosten" data-tags="قبض جانبی هزینه جانبی نبن‌کوستن فاکتور صاحبخونه" href="letters/nebenkosten-belege/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">دیدن فاکتورهای قبض جانبی</span><bdi lang="de" class="lt-de">Belegeinsicht Nebenkosten</bdi></span><span class="lt-chip">۱۲ ماه</span></a>
+        <a class="lt-card" data-topic="shop" data-category="خرید و حق مصرف‌کننده" data-title="پس دادن خرید اینترنتی" data-de="Widerruf Online-Kauf" data-tags="پس دادن خرید اینترنتی پشیمونی برگشت پول آنلاین فروشگاه" href="letters/widerruf-online-kauf/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">پس دادن خرید اینترنتی</span><bdi lang="de" class="lt-de">Widerruf Online-Kauf</bdi></span><span class="lt-chip">۱۴ روز</span></a>
+        <a class="lt-card" data-topic="fresh" data-category="تازه رسیده‌ام" data-title="درخواست وقت بیشتر از اداره" data-de="Bitte um Fristverlängerung" data-tags="تمدید مهلت وقت مدارک اداره ددلاین" data-extra href="letters/fristverlaengerung/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">درخواست وقت بیشتر از اداره</span><bdi lang="de" class="lt-de">Bitte um Fristverlängerung</bdi></span><span class="lt-chip">قبل از آخر مهلت</span></a>
+        <a class="lt-card" data-topic="home" data-category="خانه و اجاره" data-title="خبر دادن خرابی به صاحبخونه" data-de="Mängelanzeige" data-tags="خرابی کپک شوفاژ آب گرم صاحبخونه تعمیر کم کردن اجاره" data-extra href="letters/maengelanzeige/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">خبر دادن خرابی به صاحبخونه</span><bdi lang="de" class="lt-de">Mängelanzeige</bdi></span><span class="lt-chip">فوری</span></a>
+        <a class="lt-card" data-topic="work" data-category="کار و پول و مالیات" data-title="پیشنهاد پرداخت قسطی" data-de="Bitte um Ratenzahlung" data-tags="قسط قسطی بدهی صورتحساب اخطار اینکاسو پول" data-extra href="letters/ratenzahlung/"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">پیشنهاد پرداخت قسطی</span><bdi lang="de" class="lt-de">Bitte um Ratenzahlung</bdi></span><span class="lt-chip">قبل از سررسید</span></a>
+        <a class="lt-card" data-topic="fresh" data-category="تازه رسیده‌ام" data-title="درخواست حساب پایه از بانک" data-de="Antrag Basiskonto" data-tags="حساب پایه بانک حساب بانکی" data-extra href="guide/basiskonto/#letter-section"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">درخواست حساب پایه از بانک</span><bdi lang="de" class="lt-de">Antrag Basiskonto</bdi></span></a>
+        <a class="lt-card" data-topic="home" data-category="خانه و اجاره" data-title="اجازه‌ی سگ یا گربه از صاحبخونه" data-de="Zustimmung Tierhaltung" data-tags="سگ گربه حیوان خانگی صاحبخونه" data-extra href="guide/haustier-mietwohnung/#letter-section"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">اجازه‌ی سگ یا گربه از صاحبخونه</span><bdi lang="de" class="lt-de">Zustimmung Tierhaltung</bdi></span></a>
+        <a class="lt-card" data-topic="work" data-category="کار و پول و مالیات" data-title="اصلاح گواهی کار" data-de="Korrektur Arbeitszeugnis" data-tags="گواهی کار نمره کارفرما" data-extra href="guide/arbeitszeugnis/#letter-section"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">اصلاح گواهی کار</span><bdi lang="de" class="lt-de">Korrektur Arbeitszeugnis</bdi></span></a>
+        <a class="lt-card" data-topic="iran" data-category="ایران و افغانستان|خانواده و بچه" data-title="دعوت‌نامه‌ی دیدار خانواده" data-de="Einladung Familienbesuch" data-tags="دعوت‌نامه ویزا پدر مادر سفارت" data-extra href="guide/einladung/#letter-section"><span class="lt-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lt-text"><span class="lt-title">دعوت‌نامه‌ی دیدار خانواده</span><bdi lang="de" class="lt-de">Einladung Familienbesuch</bdi></span></a>
+      </div>
+    </section>
+    <!-- LETTERS_END -->
+
+    <section id="guides" class="guides-section" aria-label="فهرست راهنماها">
+      <div class="guides-bar">
+        <h2 class="guides-heading">راهنماهای کاربردی</h2>
+        <div class="filter-meta">
+          <span id="filter-label" class="filter-pill">همه‌ی راهنماها: ۵ مورد</span>
+          <button id="reset-filter" class="reset-btn" type="button" hidden>نمایش همه</button>
+        </div>
+      </div>
+
+      <div class="guide-list">
+        <article
+          class="guide-card reveal"
+          data-topic="fresh"
+          data-category="تازه رسیده‌ام"
+          data-de="Basiskonto ZKG BaFin"
+          data-title="بانک گفته حساب باز نمی‌کنیم؛ حساب پایه رو چطور بگیرم؟"
+          data-tags="حساب پایه حساب بانکی بانک رد شدن بافین زکاگه تازه رسیده‌ام">
+          <div class="guide-card-top">
+            <span class="cat-tag"><span class="cat-dot" aria-hidden="true"></span><span>تازه رسیده‌ام</span></span>
+            <button
+              class="save-btn"
+              type="button"
+              data-slug="basiskonto"
+              data-topic="fresh"
+              data-cat="تازه رسیده‌ام"
+              data-title="بانک گفته حساب باز نمی‌کنیم؛ حساب پایه رو چطور بگیرم؟"
+              aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="save-label">ذخیره</span>
+            </button>
+          </div>
+          <a class="guide-card-link" href="guide/basiskonto/">
+            <span class="guide-thumb-wrap">
+              <img src="assets/img/basiskonto-reel-cover.jpg" alt="کاور ریل حساب پایه در آلمان" width="540" height="960" loading="lazy">
+            </span>
+            <span class="guide-card-body">
+              <h3 class="guide-card-title">بانک گفته حساب باز نمی‌کنیم؛ حساب پایه رو چطور بگیرم؟</h3>
+              <p class="guide-card-desc">
+                جمله‌ی درخواست کتبی تو شعبه، مهلت ده روز کاری بانک و فرم بررسی رایگان بافین برای <bdi lang="de">Basiskonto</bdi> این‌جاست.
+              </p>
+            </span>
+          </a>
+          <div class="guide-card-foot">
+            <span class="status-badge">بررسی: ۱۸ دسامبر ۲۰۲۶</span>
+            <a class="guide-read-cta" href="guide/basiskonto/">خواندن راهنما و فرم‌ها ‹</a>
+          </div>
+        </article>
+
+        <article
+          class="guide-card reveal"
+          data-topic="home"
+          data-category="خانه و اجاره"
+          data-de="Haustier Mietwohnung Hund Katze BGH BGB"
+          data-title="صاحبخونه گفته سگ و گربه ممنوعه؛ واقعا می‌تونه؟"
+          data-tags="سگ گربه حیوان خانگی حیوانات خانه‌ی اجاره‌ای صاحبخونه مستاجر اجاره">
+          <div class="guide-card-top">
+            <span class="cat-tag"><span class="cat-dot" aria-hidden="true"></span><span>خانه و اجاره</span></span>
+            <button
+              class="save-btn"
+              type="button"
+              data-slug="haustier-mietwohnung"
+              data-topic="home"
+              data-cat="خانه و اجاره"
+              data-title="صاحبخونه گفته سگ و گربه ممنوعه؛ واقعا می‌تونه؟"
+              aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="save-label">ذخیره</span>
+            </button>
+          </div>
+          <a class="guide-card-link" href="guide/haustier-mietwohnung/">
+            <span class="guide-thumb-wrap">
+              <img src="assets/img/haustier-mietwohnung-reel-cover.jpg" alt="کاور ریل سگ و گربه در خانه‌ی اجاره‌ای" width="540" height="960" loading="lazy">
+            </span>
+            <span class="guide-card-body">
+              <h3 class="guide-card-title">صاحبخونه گفته سگ و گربه ممنوعه؛ واقعا می‌تونه؟</h3>
+              <p class="guide-card-desc">
+                دو رأی دادگاه فدرال درباره‌ی منع کلی <bdi lang="de">Haustier</bdi> تو قرارداد آماده همراه نمونه‌ی نامه‌ی درخواست اجازه به صاحبخونه.
+              </p>
+            </span>
+          </a>
+          <div class="guide-card-foot">
+            <span class="status-badge">بررسی: ۱۸ دسامبر ۲۰۲۶</span>
+            <a class="guide-read-cta" href="guide/haustier-mietwohnung/">خواندن راهنما و کپی نامه ‹</a>
+          </div>
+        </article>
+
+        <article
+          class="guide-card reveal"
+          data-topic="work"
+          data-category="کار و پول و مالیات"
+          data-de="Arbeitszeugnis stets zur vollen Zufriedenheit GewO BAG"
+          data-title="تو گواهی کارم «stets» نیست؛ یعنی نمره‌ام پایین‌تره؟"
+          data-tags="گواهی کار سابقه کار نمره کارفرما تعدیل اصلاح گواهی">
+          <div class="guide-card-top">
+            <span class="cat-tag"><span class="cat-dot" aria-hidden="true"></span><span>کار و پول و مالیات</span></span>
+            <button
+              class="save-btn"
+              type="button"
+              data-slug="arbeitszeugnis"
+              data-topic="work"
+              data-cat="کار و پول و مالیات"
+              data-title="تو گواهی کارم «stets» نیست؛ یعنی نمره‌ام پایین‌تره؟"
+              aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="save-label">ذخیره</span>
+            </button>
+          </div>
+          <a class="guide-card-link" href="guide/arbeitszeugnis/">
+            <span class="guide-thumb-wrap">
+              <img src="assets/img/arbeitszeugnis-reel-cover.jpg" alt="کاور ریل نمره‌ی گواهی کار آلمان" width="540" height="960" loading="lazy">
+            </span>
+            <span class="guide-card-body">
+              <h3 class="guide-card-title">تو گواهی کارم «<bdi lang="de">stets</bdi>» نیست؛ یعنی نمره‌ام پایین‌تره؟</h3>
+              <p class="guide-card-desc">
+                مقایسه‌ی عبارت‌های نمره‌ی ۲ و ۳ تو <bdi lang="de">Arbeitszeugnis</bdi> همراه متن آلمانی درخواست اصلاح و حکم دادگاه کار.
+              </p>
+            </span>
+          </a>
+          <div class="guide-card-foot">
+            <span class="status-badge">بررسی: ۱۸ دسامبر ۲۰۲۶</span>
+            <a class="guide-read-cta" href="guide/arbeitszeugnis/">خواندن راهنما و متن اصلاح ‹</a>
+          </div>
+        </article>
+
+        <article
+          class="guide-card reveal"
+          data-topic="iran"
+          data-category="ایران و افغانستان|خانواده و بچه"
+          data-de="Einladung Verpflichtungserklärung Schengen Kontoauszüge Ausländerbehörde"
+          data-title="دعوت‌نامه برای ویزای دیدار خانواده از ایران؛ تعهدنامه لازمه؟"
+          data-tags="دعوت‌نامه دعوتنامه ویزا دیدار خانواده پدر مادر تعهدنامه سفارت تهران ایران شنگن">
+          <div class="guide-card-top">
+            <span class="cat-tag"><span class="cat-dot" aria-hidden="true"></span><span>ایران و افغانستان</span></span>
+            <button
+              class="save-btn"
+              type="button"
+              data-slug="einladung"
+              data-topic="iran"
+              data-cat="ایران و افغانستان"
+              data-title="دعوت‌نامه برای ویزای دیدار خانواده از ایران؛ تعهدنامه لازمه؟"
+              aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="save-label">ذخیره</span>
+            </button>
+          </div>
+          <a class="guide-card-link" href="guide/einladung/">
+            <span class="guide-thumb-wrap">
+              <img src="assets/img/einladung-reel-cover.jpg" alt="کاور ریل دعوت‌نامه‌ی ویزای دیدار خانواده" width="540" height="960" loading="lazy">
+            </span>
+            <span class="guide-card-body">
+              <h3 class="guide-card-title">دعوت‌نامه برای ویزای دیدار خانواده از ایران؛ تعهدنامه لازمه؟</h3>
+              <p class="guide-card-desc">
+                کی دعوت‌نامه‌ی ساده‌ی خودت کافیه و کی سفارت تهران سراغ تعهدنامه‌ی رسمی می‌ره؟ همراه نمونه‌ی نامه‌ی <bdi lang="de">Einladung</bdi> آماده.
+              </p>
+            </span>
+          </a>
+          <div class="guide-card-foot">
+            <span class="status-badge">بررسی: ۱۸ دسامبر ۲۰۲۶</span>
+            <a class="guide-read-cta" href="guide/einladung/">خواندن راهنما و کپی نامه ‹</a>
+          </div>
+        </article>
+
+        <article
+          class="guide-card reveal"
+          data-topic="shop"
+          data-category="خرید و حق مصرف‌کننده"
+          data-de="SEPA Basislastschrift Lastschrift Chargeback BGB"
+          data-title="پول از حسابم رفته؛ چطور از بانک برش گردونم؟"
+          data-tags="برگردوندن پول برداشت مستقیم سپا کارت پرداخت بدون اجازه بانک خرید">
+          <div class="guide-card-top">
+            <span class="cat-tag"><span class="cat-dot" aria-hidden="true"></span><span>خرید و حق مصرف‌کننده</span></span>
+            <button
+              class="save-btn"
+              type="button"
+              data-slug="lastschrift-zurueck"
+              data-topic="shop"
+              data-cat="خرید و حق مصرف‌کننده"
+              data-title="پول از حسابم رفته؛ چطور از بانک برش گردونم؟"
+              aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="save-label">ذخیره</span>
+            </button>
+          </div>
+          <a class="guide-card-link" href="guide/lastschrift-zurueck/">
+            <span class="guide-thumb-wrap">
+              <img src="assets/img/lastschrift-zurueck-reel-cover.jpg" alt="کاور ریل برگردوندن پول از بانک" width="540" height="960" loading="lazy">
+            </span>
+            <span class="guide-card-body">
+              <h3 class="guide-card-title">پول از حسابم رفته؛ چطور از بانک برش گردونم؟</h3>
+              <p class="guide-card-desc">
+                مهلت ۸ هفته‌ای برای <bdi lang="de">SEPA Basislastschrift</bdi> با اجازه، مهلت ۱۳ ماهه‌ی پرداخت بدون اجازه و پیگیری <bdi lang="de">Chargeback</bdi> کارت.
+              </p>
+            </span>
+          </a>
+          <div class="guide-card-foot">
+            <span class="status-badge">بررسی: ۱۸ دسامبر ۲۰۲۶</span>
+            <a class="guide-read-cta" href="guide/lastschrift-zurueck/">خواندن راهنما و منابع ‹</a>
+          </div>
+        </article>
+      </div>
+
+      <div id="guides-empty" class="empty-state" hidden>
+        توی این بخش هنوز راهنمای بررسی‌شده اضافه نشده یا با این عبارت موردی پیدا نشد. «نمایش همه» رو بزن.
+      </div>
+    </section>
+
+    <!-- OWN_START --><section id="own" class="own-work" aria-label="کارهای دیگه‌ی ما">
+      <div class="own-head"><h2>کارهای دیگه‌ی ما</h2><span class="ad-badge">تبلیغ</span></div>
+      <div class="own-grid">
+        <article class="own-card">
+          <h3>برای کارت سایت می‌خوای؟</h3>
+          <p>سایت و نرم‌افزار می‌سازیم. تو فارسی توضیح می‌دی، متن آلمانیش رو ما می‌نویسیم. این طرح‌های نمونه رو باز کن و ببین:</p>
+          <ul class="own-shots" tabindex="0" aria-label="طرح‌های نمونه"><li><a href="https://devpars.de/demos/oliva/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-oliva.webp" alt="طرح نمونه‌ی سایت، رستوران" width="640" height="422" loading="lazy"><span>رستوران</span></a></li><li><a href="https://devpars.de/demos/werkraum/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-werkraum.webp" alt="طرح نمونه‌ی سایت، خدمات فنی" width="640" height="422" loading="lazy"><span>خدمات فنی</span></a></li><li><a href="https://devpars.de/demos/sera/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-sera.webp" alt="طرح نمونه‌ی سایت، سالن زیبایی" width="640" height="422" loading="lazy"><span>سالن زیبایی</span></a></li><li><a href="https://devpars.de/demos/aura/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-aura.webp" alt="طرح نمونه‌ی سایت، فروش محصول" width="640" height="422" loading="lazy"><span>فروش محصول</span></a></li><li><a href="https://devpars.de/demos/monolith/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-monolith.webp" alt="طرح نمونه‌ی سایت، معماری" width="640" height="422" loading="lazy"><span>معماری</span></a></li><li><a href="https://devpars.de/demos/flowspace/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-flowspace.webp" alt="طرح نمونه‌ی سایت، نرم‌افزار" width="640" height="422" loading="lazy"><span>نرم‌افزار</span></a></li><li><a href="https://devpars.de/demos/orbit/" target="_blank" rel="noopener noreferrer"><img src="assets/img/design-orbit.webp" alt="طرح نمونه‌ی سایت، سه‌بعدی" width="640" height="422" loading="lazy"><span>سه‌بعدی</span></a></li></ul>
+          <a class="own-btn" href="https://devpars.de/fa/" target="_blank" rel="noopener noreferrer">قیمت و سفارش سایت ‹</a>
+        </article>
+        <article class="own-card own-app">
+          <div class="own-app-top"><img src="assets/img/avaye-jan.webp" alt="آیکون اپ آوای جان" width="64" height="64" loading="lazy"><h3>آوای جان، سازهای ایرانی تو گوشیت</h3></div>
+          <p>سنتور، سه‌تار، تار، کمانچه، نی، عود، دف، تنبک و پیانو. هفته‌ی اول همه‌اش رایگانه، بعدش پیانو، سنتور و دف رایگان می‌مونن. برای اندروید.</p>
+          <a class="own-btn" href="https://play.google.com/store/apps/details?id=com.arman.avayejan" target="_blank" rel="noopener noreferrer">گرفتن از گوگل‌پلی ‹</a>
+        </article>
+      </div>
+    </section><!-- OWN_END -->
+
+    <section class="gateway-grid reveal" aria-label="خدمات و تبلیغات">
+      <a class="gateway-card" href="services/">
+        <span class="gateway-kicker">خدمات</span>
+        <h2 class="gateway-title">خدمات رایگان و برنامه‌های به‌زودی</h2>
+        <p class="gateway-desc">ببین الان چی تو روال آلمان رایگانه و چه کمک‌های شخصی‌تری مثل بررسی نامه‌ی آلمانی قراره اضافه بشه.</p>
+        <span class="gateway-link-label">رفتن به صفحه‌ی خدمات ‹</span>
+      </a>
+
+      <a class="gateway-card" href="ads/">
+        <span class="gateway-kicker amber">برای کسب‌وکارها</span>
+        <h2 class="gateway-title">تبلیغ تو روال آلمان</h2>
+        <p class="gateway-desc">آشنایی با مخاطب پیج، قالب‌های معرفی تو سایت و ریل اینستاگرام و راه هماهنگی مستقیم تو دایرکت.</p>
+        <span class="gateway-link-label">مشاهده‌ی صفحه‌ی تبلیغ ‹</span>
+      </a>
+    </section>
+
+    <section id="wortak" class="wortak-card reveal" aria-label="بخش ورتک">
+      <div class="wortak-media">
+        <img src="assets/img/wortak-cover.jpg" alt="کاور قسمت شانزدهم کارتون ورتک" width="800" height="450" loading="lazy">
+      </div>
+      <div class="wortak-body">
+        <span class="wortak-badge">یوتیوب ورتک</span>
+        <h2>ورتک — اصطلاح‌های اداری آلمانی با داستان و تصویر</h2>
+        <p>
+          توی سری قسمت‌های ورتک در یوتیوب، کلمه‌های سخت اداره‌جات و موقعیت‌های واقعی زندگی تو آلمان رو ساده و تصویری یاد می‌گیری تا پای باجه‌ی اداره گیر نکنی.
+        </p>
+        <a class="wortak-link" href="https://www.youtube.com/@wortakde" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.6 7.2a2.7 2.7 0 00-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 00-1.9 1.9A28.7 28.7 0 002 12a28.7 28.7 0 00.4 4.8 2.7 2.7 0 001.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 001.9-1.9A28.7 28.7 0 0022 12a28.7 28.7 0 00-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/>
+          </svg>
+          <span>تماشای کانال یوتیوب ورتک</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <p class="footer-brand">روال آلمان</p>
+      <p class="footer-tag">
+        راهنمای جمع‌وجور و خودمونی کارهای اداری، نامه‌ها و قانون زندگی روزمره در آلمان به زبان فارسی.
+      </p>
+      <p class="footer-contact-title">تماس با ما</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">پیام در دایرکت اینستاگرام</a>
+        <a href="https://www.youtube.com/@wortakde" target="_blank" rel="noopener noreferrer">کانال یوتیوب ورتک</a>
+        <a href="https://t.me/WoerterErinnerung" target="_blank" rel="noopener noreferrer">کانال تلگرام ورتک</a>
+      </div>
+      <p class="footer-legal"><a href="impressum/" lang="de">Impressum</a><a href="datenschutz/" lang="de">Datenschutz</a></p>
+    </div>
+  </footer>
+
+  <div class="sticky-follow-bar">
+    <a class="follow-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+      </svg>
+      <span>دنبال کردن روال آلمان در اینستاگرام</span>
+    </a>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

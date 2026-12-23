@@ -2746,6 +2746,9 @@ bdi[lang="de"] {
 .lf-line-de { font-size: 13.2px; line-height: 1.5; color: var(--ink-soft); text-align: left; }
 .lf-hint { margin: 0 0 10px; font-size: 14px; line-height: 1.75; color: var(--ink-soft); }
 .lf-inapp { padding: 11px 13px; border-radius: 12px; background: #FEF3C7; color: #78350F; font-weight: 700; }
+.lf-out { display: flex; align-items: center; justify-content: center; min-height: 48px; margin: 10px 0; padding: 0 16px; border-radius: var(--r-pill); background: #78350F; color: #fff; font-size: 15.5px; font-weight: 800; text-decoration: none; }
+.lf-out:active { transform: scale(0.985); }
+.lt-actions .lf-out { flex: 1 1 100%; margin: 0; }
 .lf-pad { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; border: 1.5px dashed var(--border-strong); border-radius: 12px; background: #fff; touch-action: none; cursor: crosshair; }
 .lf-file { display: flex; align-items: center; justify-content: center; min-height: 44px; margin: 9px 0 0; border: 1px solid var(--border-strong); border-radius: var(--r-pill); font-size: 14.5px; font-weight: 800; color: var(--ink); cursor: pointer; }
 .lf-file input { position: absolute; width: 1px; height: 1px; opacity: 0; }

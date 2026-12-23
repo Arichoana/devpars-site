@@ -16,6 +16,20 @@
   var MISSING = '____________';
   var IN_APP = /Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent);
   var IN_APP_HINT = 'اگه چیزی باز نشد، از منوی سه‌نقطه‌ی بالا سایت رو تو مرورگر گوشیت باز کن و دوباره امتحان کن. متن نامه رو همین‌جا هم می‌تونی کپی کنی';
+  // Android only: a link that hands this page to the phone's own browser. iPhones have nothing like it, there the text stays.
+  var ANDROID_APP = IN_APP && /Android/i.test(navigator.userAgent);
+  function outLink() {
+    var a = document.createElement('a'), scheme = location.protocol.slice(0, -1), page = location.host + location.pathname;
+    a.className = 'lf-out';
+    a.href = 'intent://' + page + '#Intent;scheme=' + scheme + ';action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;S.browser_fallback_url=' + encodeURIComponent(scheme + '://' + page) + ';end';
+    a.textContent = 'باز کردن تو مرورگر گوشی';
+    return a;
+  }
+  function inAppNote(what) {
+    if (!ANDROID_APP) { say(IN_APP_HINT, true); return; }
+    say(what + ' با دکمه‌ی پایین برو تو مرورگر گوشیت. اونجا فرم خالیه، پس اگه این‌جا چیزی نوشتی، اول متن نامه رو کپی کن', true);
+    if (!statusEl.nextElementSibling || statusEl.nextElementSibling.className !== 'lf-out') statusEl.insertAdjacentElement('afterend', outLink());
+  }
 
   function latinDigits(s) {
     return s.replace(/[۰-۹]/g, function (c) { return c.charCodeAt(0) - 1776; }).replace(/[٠-٩]/g, function (c) { return c.charCodeAt(0) - 1632; });
@@ -144,7 +158,15 @@
     i.value = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     values[i.getAttribute('data-k')] = i.value;
   });
-  if (IN_APP) $('lf-inapp').hidden = false;
+  if (IN_APP) {
+    var hint = $('lf-inapp');
+    if (ANDROID_APP) {
+      hint.textContent = 'الان داخل اینستاگرامی و پی‌دی‌اف این‌جا دانلود نمی‌شه. قبل از پر کردن فرم، با این دکمه برو تو مرورگر گوشیت:';
+      hint.appendChild(outLink());
+      hint.appendChild(document.createTextNode('اگه باز نشد، از منوی سه‌نقطه‌ی بالا همین کار رو بکن.'));
+    }
+    hint.hidden = false;
+  }
 
   /* ---------- signature ---------- */
   function setSig(canvas) { // black ink on transparent canvas -> trimmed picture
@@ -319,7 +341,7 @@
       a.href = u; a.download = L.slug + '.pdf';
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
-      if (IN_APP) say(IN_APP_HINT, true); else note('پی‌دی‌اف آماده شد.');
+      if (IN_APP) inAppNote('پی‌دی‌اف داخل اینستاگرام دانلود نمی‌شه.'); else note('پی‌دی‌اف آماده شد.');
     }).catch(function () { say('پی‌دی‌اف ساخته نشد. دکمه‌ی چاپ رو بزن یا متن رو کپی کن', true); });
   });
   // The print rules exist only while this letter is being printed, so every other page prints normally
@@ -346,7 +368,7 @@
       box.appendChild(pg);
     });
     document.body.appendChild(box);
-    if (IN_APP) say(IN_APP_HINT, true); else note('');
+    if (IN_APP) inAppNote('چاپ داخل اینستاگرام ممکنه کار نکنه.'); else note('');
     setTimeout(function () { window.print(); }, 60);
   });
   // A browser may put old entries back into the fields after «back» or a reload: the letter follows them

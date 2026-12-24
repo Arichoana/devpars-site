@@ -27,7 +27,7 @@
   }
   function inAppNote(what) {
     if (!ANDROID_APP) { say(IN_APP_HINT, true); return; }
-    say(what + ' با دکمه‌ی پایین برو تو مرورگر گوشیت. اونجا فرم خالیه، پس اگه این‌جا چیزی نوشتی، اول متن نامه رو کپی کن', true);
+    say(what + ' با دکمه‌ی پایین برو تو مرورگر گوشیت. اونجا فرم خالیه، پس اگه این‌جا چیزی نوشتی، اول متن نامه رو کپی کن. اگه اینستاگرام پرسید، Continue یا همون «ادامه» رو بزن', true);
     if (!statusEl.nextElementSibling || statusEl.nextElementSibling.className !== 'lf-out') statusEl.insertAdjacentElement('afterend', outLink());
   }
 
@@ -163,7 +163,7 @@
     if (ANDROID_APP) {
       hint.textContent = 'الان داخل اینستاگرامی و پی‌دی‌اف این‌جا دانلود نمی‌شه. قبل از پر کردن فرم، با این دکمه برو تو مرورگر گوشیت:';
       hint.appendChild(outLink());
-      hint.appendChild(document.createTextNode('اگه باز نشد، از منوی سه‌نقطه‌ی بالا همین کار رو بکن.'));
+      hint.appendChild(document.createTextNode('اگه اینستاگرام پرسید، Continue یا همون «ادامه» رو بزن. اگه باز نشد، از منوی سه‌نقطه‌ی بالا همین کار رو بکن.'));
     }
     hint.hidden = false;
   }

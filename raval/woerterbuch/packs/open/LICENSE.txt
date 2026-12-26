@@ -1,0 +1,20 @@
+The files in this folder (packs/open) are licensed under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Sources
+- German Wiktionary, https://de.wiktionary.org/ , dump of 1 December 2026, by the Wiktionary contributors
+  (the authors of each page are listed in its version history), CC BY-SA 4.0
+- OpenThesaurus, https://www.openthesaurus.de/ , version of 20 December 2026, by Daniel Naber and contributors,
+  offered under LGPL 2.1 or CC BY-SA 4.0; CC BY-SA 4.0 is used here
+
+Changes: only headword, gender, plural, verb forms, comparison, IPA, base form and synonyms were taken over;
+the data was sorted into 256 JSON files; forms.txt and heads.txt were derived from it by a script.
+
+You may copy, share and adapt these files, also commercially, if you name the sources, link the licence,
+say what you changed and pass your version on under the same licence.
+These files are delivered plain and without any technical lock.
+
+The Persian meanings, notes and example sentences of the app are a separate work in another folder (packs/own).
+They are not part of this data and not covered by this licence.

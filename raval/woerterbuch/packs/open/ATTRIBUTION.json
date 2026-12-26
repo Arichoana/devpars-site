@@ -1,0 +1,25 @@
+{
+ "title": "Open German grammar and synonym data",
+ "license": "CC BY-SA 4.0",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "sources": [
+  {
+   "name": "Wiktionary (deutsch)",
+   "url": "https://de.wiktionary.org/",
+   "authors": "Wiktionary contributors, see the history of each page at de.wiktionary.org",
+   "license": "CC BY-SA 4.0",
+   "version": "dump 2026-12-01",
+   "used": "headwords, gender, plural, verb forms, comparison, IPA, base forms"
+  },
+  {
+   "name": "OpenThesaurus",
+   "url": "https://www.openthesaurus.de/",
+   "authors": "Daniel Naber and contributors",
+   "license": "CC BY-SA 4.0",
+   "version": "2026-12-20",
+   "used": "synonyms"
+  }
+ ],
+ "changes": "Extracted from the dumps, reduced to the fields named above, sorted into 256 JSON files; forms.txt lists written forms with their base words and was derived by a script.",
+ "this_pack": "These files are a derived database and are offered under CC BY-SA 4.0. You may copy, change and share them under the same licence."
+}

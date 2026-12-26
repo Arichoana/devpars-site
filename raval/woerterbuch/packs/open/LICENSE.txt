@@ -9,8 +9,12 @@ Sources
 - OpenThesaurus, https://www.openthesaurus.de/ , version of 20 December 2026, by Daniel Naber and contributors,
   offered under LGPL 2.1 or CC BY-SA 4.0; CC BY-SA 4.0 is used here
 
-Changes: only headword, gender, plural, verb forms, comparison, IPA, base form and synonyms were taken over;
-the data was sorted into 256 JSON files; forms.txt and heads.txt were derived from it by a script.
+Changes: headword, gender, plural, verb forms, comparison, IPA, base form and synonyms
+were extracted. The data was sorted into 256 files. forms.txt and heads.txt were derived by script.
+German definitions and examples in de/*.json were selected from the German Wiktionary dump,
+wiki markup removed, context labels normalized and sentences grouped by meaning.
+Each key is a page name. Contributors and changes for each word:
+https://de.wiktionary.org/w/index.php?title={URL-encoded_word}&action=history
 
 You may copy, share and adapt these files, also commercially, if you name the sources, link the licence,
 say what you changed and pass your version on under the same licence.

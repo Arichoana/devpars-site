@@ -20,6 +20,16 @@
    "license": "CC BY-SA 4.0",
    "version": "2026-12-20",
    "used": "synonyms"
+  },
+  {
+   "section": "near",
+   "name": "Wiktionary (deutsch)",
+   "url": "https://de.wiktionary.org/",
+   "authors": "German Wiktionary contributors",
+   "license": "CC BY-SA 4.0",
+   "version": "Dump downloaded 2026-12-21",
+   "history": "https://de.wiktionary.org/w/index.php?title={word}&action=history",
+   "used": "Synonyms, related words, opposites, counterparts and English translations. Selected, classified and ranked."
   }
  ],
  "changes": "Grammar and synonyms sorted into 256 buckets. Derived forms and headwords. German sections selected, wiki markup removed, usage labels normalized, examples grouped by sense in de/*.json.",

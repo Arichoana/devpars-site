@@ -16,6 +16,7 @@ wiki markup removed, context labels normalized and sentences grouped by meaning.
 Each key is a page name. Contributors and changes for each word:
 https://de.wiktionary.org/w/index.php?title={URL-encoded_word}&action=history
 
+Near words in near/*.json: German Wiktionary contributors, CC BY-SA 4.0. Lists selected, classified and ranked.
 You may copy, share and adapt these files, also commercially, if you name the sources, link the licence,
 say what you changed and pass your version on under the same licence.
 These files are delivered plain and without any technical lock.

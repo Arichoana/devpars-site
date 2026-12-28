@@ -61,12 +61,12 @@
 
   function applyFilters() {
     if (!guideCards.length) return;
-    var query = searchInput ? normalizeFa(searchInput.value) : '';
+    var query = searchInput && !document.getElementById('search-results') ? normalizeFa(searchInput.value) : '';
     var words = query ? query.split(' ') : [];
     var normCat = normalizeFa(activeCategory);
     var filtering = Boolean(query || normCat);
 
-    if (clearBtn) {
+    if (clearBtn && !document.getElementById('search-results')) {
       clearBtn.classList.toggle('visible', query.length > 0);
     }
 

@@ -2,7 +2,7 @@
    Empty COUNT = switched off. If the counter does not answer, nothing is shown and nothing breaks. */
 (function () {
   'use strict';
-  var COUNT = '';
+  var COUNT = 'https://raval-count.arman-nakhaie.workers.dev';
   if (!COUNT || !window.fetch) return;
   var off = navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1', ua = navigator.userAgent || '';
   try { if (/[?&]nocount\b/.test(location.search)) localStorage.setItem('raval_nocount', '1'); off = off || !!localStorage.getItem('raval_nocount'); } catch (e) {}

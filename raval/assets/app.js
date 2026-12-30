@@ -1,3 +1,64 @@
+/* Readers counter (30.12.2026). No cookie, no third-party tool: one short message to our own counter, see datenschutz/ section "Zählung".
+   Empty COUNT = switched off. If the counter does not answer, nothing is shown and nothing breaks. */
+(function () {
+  'use strict';
+  var COUNT = '';
+  if (!COUNT || !window.fetch) return;
+  var off = navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1', ua = navigator.userAgent || '';
+  try { if (/[?&]nocount\b/.test(location.search)) localStorage.setItem('raval_nocount', '1'); off = off || !!localStorage.getItem('raval_nocount'); } catch (e) {}
+
+  function send(o) { if (!off) fetch(COUNT + '/h', { method: 'POST', body: JSON.stringify(o), keepalive: true, credentials: 'omit' }).catch(function () {}); }
+  function source() {
+    var h = ''; try { h = new URL(document.referrer).hostname; } catch (e) {}
+    if (h === location.hostname) return 'site';
+    if (/instagram/i.test(h + ua)) return 'instagram';
+    if (/tiktok|musical_ly|bytedance/i.test(h + ua)) return 'tiktok';
+    if (/youtube|youtu\.be/i.test(h)) return 'youtube';
+    if (/(^|\.)(google|bing|duckduckgo|ecosia|yahoo|startpage)\./i.test(h)) return 'search';
+    return h ? 'other' : 'direct';
+  }
+  send({ p: location.pathname.replace(/index\.html$/, ''), r: source() });
+
+  var fa = function (n) { return String(n).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; }); };
+  var spots = {};   // story id -> function that puts the eye there
+  function eye(n) {
+    var s = document.createElement('span'); s.className = 'news-eye'; s.setAttribute('role', 'img'); s.setAttribute('aria-label', fa(n) + ' نفر خوندن'); s.title = fa(n) + ' نفر خوندن';
+    s.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b></b>';
+    s.lastChild.textContent = fa(n); return s;
+  }
+  var stories = [].slice.call(document.querySelectorAll('.news-day-card .news-story-item'));
+  stories.forEach(function (a) {
+    var t = a.closest('.news-day-card').querySelector('time[datetime]'), m = /(\d)$/.exec(a.id || ''); if (!t || !m) return;
+    a.countId = t.getAttribute('datetime') + '/' + m[1];
+    spots[a.countId] = function (n) {
+      var l = a.querySelector('.news-source-link'), f = document.createElement('div'); if (!l) return;
+      f.className = 'news-foot'; a.insertBefore(f, l); f.appendChild(l); f.appendChild(eye(n));
+    };
+  });
+  var home = document.querySelector('#today .today-date[data-day]');
+  if (home) spots[home.getAttribute('data-day') + '/0'] = function (n) { var b = document.querySelector('#today .today-body'); if (b) b.appendChild(eye(n)); };
+
+  var ids = Object.keys(spots);
+  for (var i = 0; i < ids.length; i += 60) {
+    fetch(COUNT + '/n?ids=' + ids.slice(i, i + 60).join(','), { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (x) { Object.keys(x).forEach(function (k) { if (spots[k] && x[k] > 2) spots[k](x[k]); }); }).catch(function () {});
+  }
+
+  /* a story counts as read after four seconds in view, with the page in front */
+  if (off || !stories.length || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (e) {
+      var a = e.target; clearTimeout(a.countTimer);
+      if (!a.countId || !(e.intersectionRatio >= 0.6 || e.intersectionRect.height > window.innerHeight * 0.5)) return;
+      a.countTimer = setTimeout(function wait() {
+        if (document.hidden) { a.countTimer = setTimeout(wait, 4000); return; }
+        io.unobserve(a); send({ s: a.countId });
+      }, 4000);
+    });
+  }, { threshold: [0, 0.3, 0.6, 0.9] });
+  stories.forEach(function (a) { io.observe(a); });
+})();
+
 (function () {
   'use strict';
 

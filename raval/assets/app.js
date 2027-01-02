@@ -133,10 +133,11 @@
 
     var visibleCount = 0;
     guideCards.forEach(function (card) {
-      var show = cardMatches(card, words, normCat);
+      var hit = cardMatches(card, words, normCat);
+      var show = hit && (filtering || !card.hasAttribute('data-extra'));
       card.hidden = !show;
+      if (hit) visibleCount++;
       if (show) {
-        visibleCount++;
         card.classList.add('is-visible');
       }
     });
@@ -163,6 +164,9 @@
       } else {
         filterLabel.textContent = 'همه‌ی راهنماها: ' + toFaDigits(visibleCount) + ' مورد';
       }
+      // unfiltered: the link to the full list stands here instead of the counter
+      var allGuides = document.getElementById('all-guides');
+      if (allGuides) { allGuides.hidden = filtering; filterLabel.hidden = !filtering; }
     }
 
     if (resetBtn) {

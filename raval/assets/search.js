@@ -5,13 +5,17 @@
   if (!input || !box || !window.fetch) return;
   document.documentElement.classList.add('has-search-panel');
   var root = document.body.getAttribute('data-root') || './', data = null, loading = null, current = [], failed = false;
-  var STOP = ' ها های هایی ی رو را از به تو در و که با برای یه یک این اون هم می نمی من تا یا اگه اگر چه چی چطور چطوری چگونه ایا کنم کن داره دارم المان ';
+  var STOP = ' ها های هایی ی رو را از به تو در و که با برای یه یک این اون هم می نمی من تا یا اگه اگر چه چی چطور چطوری چگونه ایا کنم کن داره دارم المان be az dar ro ra va man chetor chetori chand mikham der die das und fur ein eine im zu mit ich wie ';
   // words people type for the same thing; every group works in all directions
-  var SAME = ['اجاره کرایه miete', 'صاحبخونه صاحبخانه صابخونه موجر vermieter', 'ودیعه رهن کاوتسیون کاوسیون kaution', 'وونگلد وونگلت wohngeld', 'خونه خانه مسکن wohnung', 'خانواده فامیل پدر مادر والدین',
-    'شغل کار استخدام نیرو job arbeit arbeitsplatz', 'اخراج فسخ لغو کنسل kundigung kundigen', 'حقوق دستمزد lohn gehalt', 'جریمه بوسگلد bussgeld strafe', 'بیمه کرانکن کاسه krankenkasse versicherung',
-    'بانک حساب اشپارکاسه konto bank sparkasse', 'بلیت بلیط تیکت ticket deutschlandticket', 'قطار مترو اتوبوس بان bahn zug bus', 'ماشین خودرو اتومبیل auto', 'اقامت ویزا aufenthalt aufenthaltstitel visum', 'پاس پاسپورت گذرنامه pass reisepass',
-    'پناهندگی پناهنده پناهجو asyl', 'دعوتنامه دعوت einladung', 'برق strom', 'گاز شوفاژ گرمایش gas heizung', 'مالیات فینانس steuer finanzamt', 'دکتر پزشک بیمارستان درمان arzt', 'بچه کودک فرزند مهد kind kita kindergeld',
-    'جاب سنتر جابسنتر بورگرگلد jobcenter burgergeld', 'مدرسه دانشگاه تحصیل schule', 'سگ گربه حیوان haustier hund katze', 'گارانتی پس مرجوع widerruf ruckgabe', 'اعتراض شکایت widerspruch', 'پلیس کلاهبرداری کلاهبردار polizei betrug', 'خودکشی افسردگی روان زلزورگه'].map(function (g) { return g.split(' '); });
+  var SAME = ['اجاره کرایه miete ejare ejareh keraye kerayeh', 'صاحبخونه صاحبخانه صابخونه موجر vermieter sahebkhone sabkhone', 'ودیعه رهن کاوتسیون کاوسیون kaution vadie vadiye', 'وونگلد وونگلت wohngeld', 'خونه خانه مسکن wohnung khoone khooneh khone khune khane maskan', 'خانواده فامیل پدر مادر والدین pedar madar valedein khanevade eltern familiennachzug',
+    'شغل کار استخدام نیرو job arbeit arbeitsplatz kar shoghl', 'اخراج فسخ لغو کنسل cancel canceled kundigung kundigen ekhraj faskh', 'حقوق دستمزد lohn gehalt hoghoogh hoghugh hoghogh hoquq dastmozd', 'جریمه بوسگلد bussgeld strafe jarime', 'بیمه کرانکن کاسه krankenkasse versicherung bime bimeh',
+    'بانک حساب اشپارکاسه konto bank sparkasse hesab banki', 'بلیت بلیط تیکت ticket deutschlandticket', 'قطار مترو اتوبوس بان bahn zug bus', 'ماشین خودرو اتومبیل auto', 'اقامت ویزا aufenthalt aufenthaltstitel visum eghamat eqamat viza', 'پاس پاسپورت گذرنامه pass reisepass pasport gozarname',
+    'پناهندگی پناهنده پناهجو asyl panahande panahandegi', 'دعوتنامه دعوت einladung davatname davatnameh davat', 'برق strom', 'گاز شوفاژ گرمایش gas heizung', 'مالیات مالیاتی فینانس اشتویر steuer finanzamt steuererklarung maliat maliyat', 'دکتر پزشک بیمارستان درمان arzt doktor pezeshk', 'بچه کودک فرزند مهد kind kita kindergeld bache bacheh koodak',
+    'جاب سنتر جابسنتر بورگرگلد jobcenter burgergeld grundsicherung', 'مدرسه دانشگاه تحصیل schule madrese daneshgah', 'سگ گربه حیوان haustier hund katze sag gorbe', 'گارانتی پس مرجوع widerruf ruckgabe', 'اعتراض شکایت widerspruch eteraz shekayat', 'پلیس کلاهبرداری کلاهبردار polizei betrug', 'خودکشی افسردگی روان زلزورگه',
+    'دائم دایم دائمی unbefristet niederlassung niederlassungserlaubnis نیدرلاسونگ daem dayem daemi', 'تابعیت شهروندی einburgerung staatsangehorigkeit staatsburgerschaft tabeiat tabeyat shahrvandi', 'تمدید verlangerung verlangern tamdid',
+    'مریض مریضی بیمار بیماری استعلاجی کرانک krank krankmeldung krankschreibung bimari mariz marizi estelaji', 'گواهینامه رانندگی fuhrerschein govahiname govahinameh ranandegi', 'پرستاری پرستار مراقبت سالمند pflege pflegegeld parastari parastar moraghebat',
+    'مهلت فریست frist fristen mohlat', 'نامه brief nameh', 'بیکاری بیکار arbeitslos arbeitslosengeld sperrzeit bikari bikar', 'طلاق جدایی scheidung talagh talaq', 'باردار حامله بارداری زایمان schwanger bardar hamele', 'پول pool pul',
+    'اورژانس اضطراری notruf notfall orjans', 'حواله صرافی havale sarrafi', 'کتک خشونت frauenhaus gewalt', 'لغت دیکشنری worterbuch loghat dictionary', 'پرواز هواپیما flug fluge parvaz havapeyma', 'جنگ حمله بمباران krieg jang hamle', 'استرس اضطراب نگرانی seelsorge telefonseelsorge'].map(function (g) { return norm(g).split(' '); }); // norm: «steuer» is stored as «steur», so the list must be too
 
   function norm(s) {
     s = (window.ravalNormalize ? window.ravalNormalize(s) : String(s).toLowerCase());
@@ -60,7 +64,7 @@
       qs.forEach(function (q) { var s = score(q, o); if (s > 0) { got++; sum += s; } });
       if (got < qs.length && qs.length > 1 && joined.length >= 5 && (o.As + ' ' + o.Bs).indexOf(joined) !== -1) { got = qs.length; sum += 4; }
       if (!got) return;
-      var r = { o: o, s: sum / qs.length + (o.k === 'خبر' ? 0 : 0.6) - n / 1000 };
+      var r = { o: o, s: sum / qs.length + (o.k === 'خبر' ? 0 : 0.9) - n / 1000 };
       if (got === qs.length) full.push(r); else if (sum >= 1.5) part.push(r);
     });
     var use = full.length ? full : part;
@@ -89,6 +93,7 @@
     var r = find(q), LIMIT = 8; current = r.items;
     if (!r.items.length) {
       box.appendChild(el('p', 'sr-note', 'درباره «' + q + '» هنوز چیزی تو سایت نداریم. یه کلمه‌ی ساده‌تر بزن، مثلا اجاره، شغل یا دعوت‌نامه.'));
+      var all = el('a', 'sr-all', 'همه‌ی راهنماها رو ببین'); all.href = root + 'guide/'; box.appendChild(all);
       show(); return;
     }
     box.appendChild(el('p', 'sr-note', r.loose ? 'دقیقا همین رو نداریم، این‌ها نزدیکن:' : fa(r.items.length) + ' نتیجه'));

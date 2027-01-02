@@ -1,6 +1,102 @@
 {
- "checked": "2027-01-02T14:40:00+01:00",
+ "checked": "2027-01-02T15:37:00+01:00",
  "entries": [
+  {
+   "sources": [
+    {
+     "name": "تاگس‌شاو، نفت و اقتصاد",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
+    },
+    {
+     "name": "تاگس‌شاو، سقف قیمت",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+    },
+    {
+     "name": "{{ntv}}، قیمت‌های امروز",
+     "url": "https://www.n-tv.de/wirtschaft/Tankrabatt-Ende-und-neue-Eskalation-im-Iran-So-reagieren-die-Preise-fuer-Benzin-und-Diesel-id31691918.html"
+    }
+   ],
+   "id": "0102-1527",
+   "time": "2027-01-02T15:27:00+01:00",
+   "title": "بنزین تو آلمان: از ۶ ژانویه سقف قیمت میاد، ولی ارزونش نمی‌کنه",
+   "text": "تحلیلگرها می‌گن نفت دوشنبه با باز شدن بازار ممکنه طرف ۱۰۰ دلار بره. از چهارشنبه ۶ ژانویه اداره‌ی کارتل هر روز کاری برای {{E10}}، {{E5}} و دیزل یه قیمت حداکثری تعیین می‌کنه، ولی خود وزیر اقتصاد می‌گه این قیمت‌ها رو پایین نمیاره. اگه باید بنزین بزنی، صبح نرو: {{ADAC}} انتظار داره حدود ساعت هفت صبح گرون‌ترین باشه و تا شب کم‌کم ارزون‌تر بشه.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
+  {
+   "sources": [
+    {
+     "name": "{{Philenews}}، قبرس",
+     "url": "https://en.philenews.com/local/british-bases-cyprus-missile-threat-alert-take-cover/"
+    },
+    {
+     "name": "تاگس‌شاو",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
+    },
+    {
+     "name": "فرودگاه لارناکا",
+     "url": "https://www.hermesairports.com/flight-info/arrivals-and-departures-lca/"
+    },
+    {
+     "name": "وزارت خارجه‌ی آلمان، قبرس",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/zypern-node/zypernsicherheit-210258"
+    }
+   ],
+   "id": "0102-1523",
+   "time": "2027-01-02T15:23:00+01:00",
+   "title": "قبرس: پروازهای آلمان سر جاشونه، ولی دور پایگاه بریتانیا هشدار اومده",
+   "text": "تابلوی لارناکا و پافوس ساعت ۱۵:۲۰ پروازهای دوسلدورف، مونیخ، فرانکفورت و کلن رو نشون می‌داد. دولت قبرس می‌گه نزدیک پایگاه آکروتیری دو هدف هوایی رو زدن و سومی افتاد تو دریا، و روستای کنارش رو برای احتیاط تخلیه کردن. آلمان برای قبرس هشدار سفر نداده، پس کنسل کردن تور خودبه‌خود مجانی نیست، و اگه الان اون‌جایی، هشدارهای {{CY-Alert}} روی گوشیت رو جدی بگیر.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
+  {
+   "sources": [
+    {
+     "name": "{{The Peninsula}}، اطلاعیه‌ی قطر ایرویز",
+     "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-cancels-all-flights-to-doha-on-january-2-with-a-few-exceptions"
+    },
+    {
+     "name": "{{The Peninsula}}، شرط‌های بلیت",
+     "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-temporarily-cancels-flights-to-various-destinations"
+    }
+   ],
+   "id": "0102-1521",
+   "time": "2027-01-02T15:21:00+01:00",
+   "title": "قطر ایرویز امشب از آلمان به دوحه نمی‌پره",
+   "text": "شرکت ساعت ۱۴:۴۰ همه‌ی پروازهای امروز به دوحه رو کنسل کرد و فقط شش شهر رو استثنا کرد، هیچ‌کدوم تو آلمان نیست. تابلوی فرانکفورت پرواز ۲۲:۰۵ رو ساعت ۱۵:۳۰ هنوز کنسل نشون نمی‌داد، پس اول از خود شرکت بپرس. برنامه‌ی یکشنبه رو قراره امشب بگن، و تاریخ بلیت کنسل‌شده رو می‌شه تا ۱۴ روز عقب انداخت یا پولش رو پس گرفت.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
+  {
+   "sources": [
+    {
+     "name": "{{i24NEWS}}، سپتامبر ۲۰۲۶",
+     "url": "https://www.i24news.tv/en/news/middle-east/artc-three-turkish-airlines-cancel-flights-to-iran-as-us-sanctions-take-effect"
+    },
+    {
+     "name": "{{Rus Tourism News}}، سپتامبر ۲۰۲۶",
+     "url": "https://www.rustourismnews.com/2026/09/22/turkish-airlines-ajet-and-pegasus-suspend-iran-flights-as-us-sanctions-bite/"
+    }
+   ],
+   "id": "0102-1442",
+   "time": "2027-01-02T14:42:00+01:00",
+   "title": "آسمون ایران باز هم بشه، ترکیش و پگاسوس به ایران نمی‌پرن",
+   "text": "ترکیش ایرلاینز، ای‌جت و پگاسوس از ۲۱ سپتامبر به خاطر تحریم‌های آمریکا پروازهای ایران رو برداشتن. ترکیش و ای‌جت تا مارس هیچ پروازی به ایران تو سایتشون نداشتن و پگاسوس تاریخی نگفته بود، پس باز شدن آسمون این سه تا رو برنمی‌گردونه. اگه هنوز بلیتشون رو داری، از خود شرکت بپرس پولت رو پس می‌ده یا بلیت رو عوض می‌کنه.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
   {
    "sources": [
     {
@@ -61,6 +157,10 @@
   {
    "sources": [
     {
+     "name": "امارات، اطلاعیه‌ی رسمی",
+     "url": "https://www.emirates.com/english/help/travel-updates/"
+    },
+    {
      "name": "فرودگاه فرانکفورت",
      "url": "https://www.frankfurt-airport.com/de/fluege-und-airlines/abfluege.html"
     },
@@ -69,14 +169,18 @@
      "url": "https://www.munich-airport.de/alle-abfluege-1450102"
     },
     {
-     "name": "{{reisen EXCLUSIV}}",
-     "url": "https://reisenexclusiv.com/flughafen-dubai-aktuell-iran-luftraum-fluege/"
+     "name": "فرودگاه دوسلدورف",
+     "url": "https://www.dus.com/de-de/fliegen/abflug"
+    },
+    {
+     "name": "فرودگاه هامبورگ",
+     "url": "https://www.hamburg-airport.de/de/abfliegen-ankommen/abflug"
     }
    ],
    "id": "0102-1406",
    "time": "2027-01-02T14:06:00+01:00",
-   "title": "دوبی با تاخیر می‌پره، بیشتر پروازهای قطر از آلمان امروز کنسله",
-   "text": "تابلوی فرودگاه‌ها ساعت ۱۴ این رو نشون می‌داد: امارات از فرانکفورت و مونیخ حدود دو ساعت و نیم دیرتر می‌پره، و پرواز دوم مونیخ و پروازهای دوسلدورف و هامبورگ برای امروز کنسله. قطر ایرویز هر دو پرواز مونیخ و دو تا از سه پرواز فرانکفورت رو کنسل کرده. قبل از راه افتادن پروازت رو تو سایت شرکت و فرودگاه چک کن، چون هر ساعت عوض می‌شه.",
+   "title": "امارات: پرواز بعدازظهر از چهار شهر آلمان می‌ره، سه پرواز شب کنسله",
+   "text": "تابلوی فرودگاه‌ها ساعت ۱۵:۳۵ برای پرواز بعدازظهر این ساعت‌ها رو نشون می‌داد: مونیخ ۱۶:۵۰، فرانکفورت ۱۷:۰۰، دوسلدورف ۱۷:۳۰، هامبورگ ۱۸:۳۰. پرواز شب مونیخ، دوسلدورف و هامبورگ کنسله، پرواز ۲۱:۱۰ فرانکفورت نه، و برای یکشنبه هنوز هیچ شهر آلمانی تو لیست کنسلی امارات نیست. قبل از راه افتادن {{Flight Status}} رو تو سایت امارات ببین، پرواز کنسل‌شده رو هم همون‌جا تو {{Manage Your Booking}} عوض کن یا پولش رو پس بگیر.",
    "status": "confirmed",
    "tags": [
     "de"
@@ -84,7 +188,8 @@
    "more": {
     "text": "پروازم کنسل شد، حقم چیه؟",
     "path": "guide/iran-familie/#flug"
-   }
+   },
+   "fixed": "2027-01-02T15:37:00+01:00"
   },
   {
    "sources": [
@@ -284,12 +389,12 @@
   {
    "sources": [
     {
-     "name": "{{Berliner Zeitung}}",
-     "url": "https://www.berliner-zeitung.de/article/iran-krieg-liveticker-usa-israel-angriffe-trump-chamenei-10751822"
+     "name": "اعلامیه‌ی رسمی پرواز، ایران",
+     "url": "https://notac.aero/notams/6fa4920b-100d-4f2d-8568-42435d43ab1f/"
     },
     {
-     "name": "{{aero.de}}",
-     "url": "https://www.aero.de/news-54526/Emirates-fertigt-keine-Reisenden-in-Dubai-mehr-ab.html"
+     "name": "اعلامیه‌ی رسمی پرواز، عراق",
+     "url": "https://notac.aero/notams/5527cbc6-79de-4f5d-a9df-25b89c7d4a10/"
     },
     {
      "name": "سازمان هواپیمایی ایران، کانال ایسنا",
@@ -303,12 +408,12 @@
    "id": "0102-0254",
    "time": "2027-01-02T02:54:00+01:00",
    "title": "آسمون ایران حداقل تا یکشنبه ۰۹:۳۰ بسته‌ست",
-   "text": "سازمان هواپیمایی ایران صبح شنبه برای بار سوم تمدیدش کرد، این بار تا ظهر یکشنبه به وقت ایران. فرودگاه امام هم همه‌ی پروازهاش رو تا اطلاع بعدی لغو کرده. آسمون عراق تا نزدیک نیمه‌شب امشب بسته‌ست.",
+   "text": "سازمان هواپیمایی ایران از دیشب دو بار تمدیدش کرده، بار آخر تا یکشنبه ظهر به وقت ایران. ممکنه باز هم تمدید بشه، پس روی پرواز یکشنبه بعدازظهر حساب نکن، فرودگاه امام هم همه‌ی پروازهاش رو تا اطلاع بعدی لغو کرده. آسمون عراق تا نزدیک نیمه‌شب امشب بسته‌ست.",
    "status": "confirmed",
    "tags": [
     "de"
    ],
-   "fixed": "2027-01-02T14:40:00+01:00"
+   "fixed": "2027-01-02T15:37:00+01:00"
   }
  ]
 }

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>جنگ ایران، لحظه به لحظه — روال آلمان</title>
+  <meta name="description" content="خبرهای تازه‌ی جنگ ایران به فارسی، با ساعت و این‌که تایید شده یا نه. پرواز، ویزا و تجمع برای ایرانی‌های آلمان هم هست.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-root="../" data-page="jang">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="../" aria-label="خانه‌ی روال آلمان">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="#0B6E69"/>
+          <path d="M7.5 16.5V11C7.5 8.51 9.51 6.5 12 6.5C14.49 6.5 16.5 8.51 16.5 11V16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="12" r="2" fill="#F59E0B"/>
+        </svg>
+        <span>روال آلمان</span>
+      </a>
+      <nav class="top-nav" aria-label="منوی اصلی">
+        <a href="../news/">امروز</a>
+        <a href="../#guides">راهنماها</a>
+        <a href="../letters/">قالب نامه‌ها</a>
+        <a href="../#wortak">ورتک</a>
+      </nav>
+      <div class="header-actions">
+        <button id="saved-toggle" class="saved-toggle-btn" type="button" aria-label="ذخیره‌شده‌ها">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <span id="saved-count-badge" class="saved-count-badge" hidden>۰</span>
+        </button>
+        <a class="header-follow-btn" href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.1"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>دنبال کردن در اینستاگرام</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section id="saved-panel" class="saved-panel" aria-label="راهنماهای ذخیره‌شده" hidden>
+      <div class="saved-panel-head">
+        <h2 class="saved-panel-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 4.5A1.5 1.5 0 017.5 3h9A1.5 1.5 0 0118 4.5V21l-6-3.8L6 21V4.5z"/>
+          </svg>
+          <span>ذخیره‌شده‌ها</span>
+        </h2>
+        <button id="saved-close-btn" class="saved-close-btn" type="button">بستن</button>
+      </div>
+      <ul id="saved-list" class="saved-list"></ul>
+      <p id="saved-empty" class="saved-empty">هنوز راهنمایی ذخیره نکردی. دکمه‌ی «ذخیره» روی هر راهنما رو بزن تا این‌جا بمونه.</p>
+    </section>
+    <style>.wl-live{display:flex;align-items:center;gap:9px}.wl-dot{width:9px;height:9px;border-radius:50%;background:#DC2626;box-shadow:0 0 0 4px rgba(220,38,38,.18);flex-shrink:0}
+.wl-check{margin:8px 0 0;font-size:14px;font-weight:700;color:var(--ink);line-height:1.8}.wl-old{margin:10px 0 0;padding:10px 13px;border:1px solid var(--spark);border-radius:var(--r-md);background:var(--spark-soft);color:var(--spark-ink);font-size:14px;line-height:1.8}
+.wl-filter{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.wl-filter button{min-height:44px;padding:8px 15px;border:1px solid var(--border-strong);border-radius:var(--r-pill);background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:750;cursor:pointer}.wl-filter button[aria-pressed=true]{background:var(--brand-solid);border-color:var(--brand-solid);color:#fff}
+.wl-list{overflow-anchor:none}.wl-day{margin:20px 2px 10px;font-size:15px;font-weight:850;color:var(--ink-soft)}.wl-item{margin:0 0 12px;padding:14px;border:1px solid var(--border);border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--shadow-sm);scroll-margin-top:110px}
+.wl-item.wl-new{border-color:var(--brand-solid);box-shadow:0 0 0 1px var(--brand-solid)}.wl-item:target{outline:2px solid var(--brand);outline-offset:3px}.wl-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px;margin-bottom:7px}.wl-top time{font-size:15px;font-weight:850;color:var(--ink)}
+.wl-mark,.wl-fix{display:inline-block;padding:2px 10px;border-radius:var(--r-pill);font-size:12.5px;font-weight:800;line-height:1.75}.wl-confirmed{background:var(--brand-soft);color:var(--brand-ink)}.wl-open{background:var(--spark-soft);color:var(--spark-ink)}.wl-false{background:var(--surface-soft);color:var(--ink-soft);box-shadow:inset 0 0 0 1px var(--border-strong)}.wl-fix{padding-inline:0;color:var(--ink-muted)}
+.wl-item h3{margin:0;font-size:16px;font-weight:850;line-height:1.65;color:var(--ink)}.wl-item p{margin:5px 0 0;font-size:14.8px;line-height:1.9;color:var(--ink-soft)}.wl-links{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:7px}.wl-links a{display:inline-flex;align-items:center;gap:5px;min-height:36px;font-size:13.5px;font-weight:750;color:var(--brand-ink);text-decoration:underline;text-underline-offset:4px}
+.wl-src{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin-top:5px;font-size:12.5px;color:var(--ink-muted)}.wl-src a{display:inline-flex;align-items:center;min-height:32px;color:var(--ink-muted);text-decoration:underline;text-underline-offset:3px}
+.wl-none{margin:16px 2px;color:var(--ink-soft)}.wl-jump{position:fixed;inset-inline:0;bottom:18px;z-index:40;margin:auto;width:max-content;max-width:88vw;min-height:46px;padding:10px 20px;border:0;border-radius:var(--r-pill);background:var(--brand-solid);color:#fff;font:inherit;font-size:14.5px;font-weight:800;box-shadow:var(--shadow-md);cursor:pointer}.wl-list [hidden],.wl-jump[hidden],.wl-old[hidden]{display:none}
+.wl-home{display:block;margin:0 0 14px;padding:12px 14px;border:1px solid var(--border-strong);border-inline-start:4px solid #DC2626;border-radius:var(--r-lg);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}.wl-home-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:850}.wl-home-top .gi-chev{color:var(--ink-muted);flex-shrink:0}.wl-home ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}.wl-home li{display:grid;grid-template-columns:44px 1fr;gap:8px;font-size:14px;font-weight:700;line-height:1.7}.wl-home li time{font-weight:800;color:var(--ink-muted)}.wl-home small{display:block;font-size:12.3px;font-weight:700;color:var(--ink-soft)}.wl-home-check{margin:8px 0 0;font-size:12.3px;color:var(--ink-muted);line-height:1.7}
+@media (prefers-color-scheme:dark){.wl-dot{background:#F87171}.wl-home{border-inline-start-color:#F87171}}</style>
+    <nav class="crumb" aria-label="مسیر صفحه"><a href="../">خانه</a><span aria-hidden="true">‹</span><span>جنگ ایران</span></nav>
+    <div id="war-page">
+      <h1 class="guide-title wl-live"><span class="wl-dot" aria-hidden="true"></span><span>جنگ ایران، لحظه به لحظه</span></h1>
+      <p class="news-hero-sub">هر خبر با ساعت و منبع، و این‌که تایید شده یا نه. ساعت‌ها به وقت آلمانه.</p>
+      <p class="wl-check">آخرین بررسی: <time id="wl-checked" datetime="2027-01-02T11:27:00+01:00">شنبه ۲ ژانویه ۲۰۲۷، ساعت ۱۱:۲۷</time></p>
+      <p class="wl-old" id="wl-old" hidden>از آخرین بررسی بیشتر از سه ساعت گذشته. شاید خبر تازه‌تری باشه که هنوز این‌جا نیست.</p>
+      <noscript><p class="wl-old">این صفحه تو مرورگر تو خودش تازه نمی‌شه. برای خبرهای بعدی دوباره بازش کن.</p></noscript>
+      <a class="quiet-line" href="../guide/iran-familie/"><span><strong>دستت به خونواده‌ت نمی‌رسه؟</strong> تماس، ویزا، اقامت و شماره‌های کمک</span><svg class="gi-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="wl-filter" role="group" aria-label="کدوم خبرها؟"><button type="button" data-f="" aria-pressed="true">همه</button><button type="button" data-f="de" aria-pressed="false">برای ما تو آلمان</button><button type="button" data-f="rumour" aria-pressed="false">شایعه‌ها</button></div>
+      <p class="sr-only" id="wl-say" role="status"></p>
+      <div class="wl-list" id="wl-list"><h2 class="wl-day">شنبه ۲ ژانویه ۲۰۲۷</h2><article class="wl-item" id="e-0102-1110" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T11:10:00+01:00">۱۱:۱۰</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>دولت آلمان: آمریکا و ایران زود برگردن سر مذاکره</h3><p>سخنگوی دولت می‌گه خیلی نگرانن و باید از مردم عادی محافظت بشه. مرتس هم امروز تلفنی با وزیرهاش جلسه داره، موضوعش امنیت آلمانی‌ها تو منطقه‌ست.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a></div></article><article class="wl-item" id="e-0102-1103" data-tags=""><div class="wl-top"><time datetime="2027-01-02T11:03:00+01:00">۱۱:۰۳</time><span class="wl-mark wl-open">هنوز تایید نشده</span></div><h3>عراقچی می‌گه مجتبی زنده‌ست، هیچ مدرکی نشون نداده</h3><p>روزنامه‌ی گاردین نوشته عراقچی اینو به رهبرای منطقه گفته. ده ماه پیش هم درباره‌ی علی خامنه‌ای گفت «تا جایی که می‌دونم زنده‌ست»، در حالی که همون روز کشته شده بود.</p><div class="wl-src"><span>منبع:</span><a href="https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations" target="_blank" rel="noopener noreferrer">گاردین</a></div></article><article class="wl-item" id="e-0102-1057" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T10:57:00+01:00">۱۰:۵۷</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>هشدار دوباره به مردم: از صنایع نظامی و جاهای هسته‌ای فورا دور شین</h3><p>سخنگوی فارسی‌زبان ارتش اسرائیل امروز تکرارش کرد، بار اول ساعت چهار صبح بود. شاید به گوش خونواده‌ت نرسیده باشه، اگه زنگ زدن بهشون بگو.</p><div class="wl-src"><span>منبع:</span><a href="https://t.me/IranintlTV/374207" target="_blank" rel="noopener noreferrer">ایران اینترنشنال</a><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a></div></article><article class="wl-item" id="e-0102-1054" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T10:54:00+01:00">۱۰:۵۴</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>ویزای مهمونت داره تموم می‌شه و پرواز نیست؟ تمدیدش کن</h3><p>شهر کلن نوشته تو همین حالت تا ۹۰ روز تمدید می‌کنن، حتی اگه ویزا تموم شده باشه. این صفحه مال قبل از حمله‌ی تازه‌ست، ولی ایران تو لیستش هست. همین امروز به اداره‌ی خارجی‌های شهری که مهمونت توشه ایمیل بزن و دوشنبه خودتون برین.</p><div class="wl-links"><a href="../guide/iran-familie/#besuch">نامه‌ی آماده و همه‌ی قدم‌ها</a></div><div class="wl-src"><span>منبع:</span><a href="https://www.stadt-koeln.de/artikel/74057/index.html" target="_blank" rel="noopener noreferrer">شهر کلن</a></div></article><article class="wl-item" id="e-0102-1053" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T10:53:00+01:00">۱۰:۵۳</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>بدون اینترنت هم می‌شه خبر گرفت: رادیو فردا</h3><p>موج کوتاه ۷۴۶۰ کیلوهرتز شبانه‌روز پخش می‌شه. رو رادیوی ساده، موج <bdi lang="de">AM</bdi>، عدد ۸۶۴ از ۸ تا ۹ و نیم شب و ۱۲۹۶ از ۹ شب تا ۳ صبح، به وقت ایران. وقتی از ایران زنگ زدن، این سه تا عدد رو بهشون بگو.</p><div class="wl-src"><span>منبع:</span><a href="https://www.radiofarda.com/radio/waves" target="_blank" rel="noopener noreferrer">رادیو فردا</a></div></article><article class="wl-item" id="e-0102-1052" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T10:52:00+01:00">۱۰:۵۲</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>۸ و ۹ ژانویه تو ۹ شهر آلمان برنامه هست</h3><p>جمعه زنجیره‌ی انسانی و شنبه راهپیمایی یا گردهمایی، با هماهنگی دفتر رضا پهلوی: برلین، هامبورگ، هانوفر، فرانکفورت، مونیخ، نورنبرگ و تریر. کلن فقط جمعه‌ست و دوسلدورف فقط شنبه. شاید جا یا ساعتش عوض بشه، یه روز قبلش دوباره نگاه کن.</p><div class="wl-src"><span>منبع:</span><a href="https://iranopasmigirim.com/fa/events/rally/8-9-jan-2027" target="_blank" rel="noopener noreferrer">صفحه‌ی رسمی، جا و ساعت هر شهر</a></div></article><article class="wl-item" id="e-0102-1043" data-tags=""><div class="wl-top"><time datetime="2027-01-02T10:43:00+01:00">۱۰:۴۳</time><span class="wl-mark wl-open">هنوز تایید نشده</span></div><h3>ترامپ نقشه‌ی حمله‌ها رو گذاشت: ۱۵۹ نقطه تو ۲۷ استان</h3><p>نقشه رو یه کانال تلگرامی ساخته و ترامپ بدون توضیح پخشش کرده. ایران اینترنشنال هم از پیام‌های مردم به ۲۰۳ نقطه تو ۲۹ استان رسیده. خیلی از این گزارش‌ها رو هنوز کسی جدا بررسی نکرده.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a><a href="https://www.iranintl.com/202701026290" target="_blank" rel="noopener noreferrer">ایران اینترنشنال</a></div></article><article class="wl-item" id="e-0102-1034" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T10:34:00+01:00">۱۰:۳۴</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>لوفت‌هانزا تا آخر دوشنبه به شش شهر منطقه پرواز نداره</h3><p>دوبی، تل‌آویو، بیروت، امان، اربیل و بغداد تا آخر ۴ ژانویه کنسله، این رو خود لوفت‌هانزا گفته. اگه بلیت داری، می‌تونی تاریخش رو مجانی عوض کنی یا کل پولت رو پس بگیری. بعدش هم معلوم نیست، پس قبل از رفتن به فرودگاه پروازت رو چک کن.</p><div class="wl-links"><a href="../guide/iran-familie/#flug">پروازم کنسل شد، حقم چیه؟</a></div><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a><a href="https://frankfurtflyer.de/dubai-fluege-aktuell-lufthansa-eurowings-emirates-kopieren/" target="_blank" rel="noopener noreferrer"><bdi lang="de">Frankfurtflyer</bdi></a></div></article><article class="wl-item" id="e-0102-1031" data-tags=""><div class="wl-top"><time datetime="2027-01-02T10:31:00+01:00">۱۰:۳۱</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>ارتش اسرائیل: حمله‌ها چند مرحله‌ایه و زمان پایان نداره</h3><p>تو نشست خبری امروز گفتن تا هر وقت لازم باشه ادامه می‌دن و مرحله به مرحله سنگین‌ترش می‌کنن.</p><div class="wl-src"><span>منبع:</span><a href="https://t.me/ClashReport/112694" target="_blank" rel="noopener noreferrer"><bdi lang="de">Clash Report</bdi></a></div></article><article class="wl-item" id="e-0102-1027" data-tags=""><div class="wl-top"><time datetime="2027-01-02T10:27:00+01:00">۱۰:۲۷</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>قطر دو تا بندر بزرگ گاز و نفتش رو بست</h3><p>شرکت دولتی قطر انرژی به همه‌ی کشتی‌ها گفته فورا از راس لفان و مسیعید برن بیرون، چون خطر مستقیمه. معلوم نیست کی دوباره باز می‌شه.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a></div></article><article class="wl-item" id="e-0102-1013" data-tags=""><div class="wl-top"><time datetime="2027-01-02T10:13:00+01:00">۱۰:۱۳</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>کامران دانشجو، وزیر علوم احمدی‌نژاد، کشته شده</h3><p>این رو وزیر علوم خود جمهوری اسلامی اعلام کرده. آمریکا سال‌ها پیش دانشجو رو مدیر یکی از پروژه‌های مخفی سلاح هسته‌ای معرفی کرده بود.</p><div class="wl-src"><span>منبع:</span><a href="https://t.me/IranintlTV/374205" target="_blank" rel="noopener noreferrer">ایران اینترنشنال</a></div></article><article class="wl-item" id="e-0102-1011" data-tags=""><div class="wl-top"><time datetime="2027-01-02T10:11:00+01:00">۱۰:۱۱</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>اسرائیل تایید کرد: مجتبی خامنه‌ای رو هدف گرفته</h3><p>سخنگوی ارتش اسرائیل می‌گه دیشب تو مشهد هدفش بوده و هنوز دارن نتیجه رو بررسی می‌کنن. کشته شدنش تایید نشده.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a><a href="https://t.me/IranintlTV/374201" target="_blank" rel="noopener noreferrer">ایران اینترنشنال</a></div></article><article class="wl-item" id="e-0102-0939" data-tags=""><div class="wl-top"><time datetime="2027-01-02T09:39:00+01:00">۰۹:۳۹</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>فردو رو زدن، گزارشی از بالا رفتن تشعشع نیومده</h3><p>ایران حمله به تاسیسات هسته‌ای فردو رو رسما به آژانس اتمی خبر داده. آژانس می‌گه گزارشی از بالا رفتن تشعشع بیرون از اون‌جا بهش نرسیده و هنوز حواسش هست.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a></div></article><article class="wl-item" id="e-0102-0605" data-tags="rumour"><div class="wl-top"><time datetime="2027-01-02T06:05:00+01:00">۰۶:۰۵</time><span class="wl-mark wl-open">هنوز تایید نشده</span><span class="wl-fix">اصلاح شد، ساعت ۱۱:۲۷</span></div><h3>محسن رضایی کشته شده؟ بعد از حمله‌ها پیام ویدیویی داده</h3><p>از دیشب می‌گن رضایی کشته شده، ولی هیچ‌کس تاییدش نکرده. امروز صبح، بعد از حمله‌ها، یه پیام ویدیویی ازش پخش شد. پس فعلا باورش نکن.</p><div class="wl-src"><span>منبع:</span><a href="https://t.me/VahidOnline/79724" target="_blank" rel="noopener noreferrer">وحید آنلاین</a></div></article><article class="wl-item" id="e-0102-0553" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T05:53:00+01:00">۰۵:۵۳</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>اینترنت ایران از دیشب هم ضعیف‌تر شده</h3><p>نت‌بلاکس می‌گه حکومت چند تا از آخرین شبکه‌هایی رو هم که کار می‌کردن قطع کرده. پس اگه خونواده‌ت تو تلگرام و واتساپ جواب نمی‌دن، به احتمال زیاد از همینه. گوشیت رو روشن نگه دار و شماره‌ی ناشناس رو هم جواب بده.</p><div class="wl-links"><a href="../guide/iran-familie/#kontakt">خبری ازشون ندارم، چی کار کنم؟</a></div><div class="wl-src"><span>منبع:</span><a href="https://t.me/netblocks/1597" target="_blank" rel="noopener noreferrer">نت‌بلاکس</a></div></article><article class="wl-item" id="e-0102-0322" data-tags=""><div class="wl-top"><time datetime="2027-01-02T03:22:00+01:00">۰۳:۲۲</time><span class="wl-mark wl-confirmed">تایید شده</span><span class="wl-fix">اصلاح شد، ساعت ۱۱:۲۷</span></div><h3>سعید جلیلی کشته شده، باقری‌کنی هنوز رسما تایید نشده</h3><p>مرگ جلیلی رو خود حکومت تایید کرده. درباره‌ی علی باقری‌کنی رسانه‌های ایران همینو می‌نویسن، ولی صداوسیما ساعت ۱۱ صبح هنوز نوشته بود تایید نشده. هر دو سال‌ها سر پرونده‌ی هسته‌ای از طرف حکومت مذاکره کردن.</p><div class="wl-src"><span>منبع:</span><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a><a href="https://www.iranintl.com/202701021117" target="_blank" rel="noopener noreferrer">ایران اینترنشنال</a></div></article><article class="wl-item" id="e-0102-0254" data-tags="de"><div class="wl-top"><time datetime="2027-01-02T02:54:00+01:00">۰۲:۵۴</time><span class="wl-mark wl-confirmed">تایید شده</span></div><h3>آسمون ایران رو از دیشب بستن</h3><p>سازمان هواپیمایی ایران اول گفته بود تا صبح، بعد تا ظهر شنبه به وقت ایران تمدید شد، یعنی ۰۹:۳۰ ما. تا ساعت ۱۱ خبری از باز شدنش ندیدیم. عراق هم آسمونش رو امروز ۲۴ ساعت بسته.</p><div class="wl-src"><span>منبع:</span><a href="https://news.am/en/news/1084835" target="_blank" rel="noopener noreferrer"><bdi lang="de">NEWS.am</bdi></a><a href="https://www.tagesschau.de/newsticker/liveblog-iran-106.html" target="_blank" rel="noopener noreferrer">تاگس‌شاو</a></div></article></div>
+      <p class="wl-none" id="wl-none" hidden>تو این بخش هنوز خبری نیست.</p>
+      <button type="button" class="wl-jump" id="wl-jump" hidden></button>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <p class="footer-brand">روال آلمان</p>
+      <p class="footer-tag">راهنمای جمع‌وجور و خودمونی کارهای اداری، نامه‌ها و قانون زندگی روزمره در آلمان به زبان فارسی.</p>
+      <p class="footer-contact-title">تماس با ما</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/almanibefarsidicbot/" target="_blank" rel="noopener noreferrer">پیام در دایرکت اینستاگرام</a>
+        <a href="https://www.youtube.com/@wortakde" target="_blank" rel="noopener noreferrer">کانال یوتیوب ورتک</a>
+        <a href="https://t.me/WoerterErinnerung" target="_blank" rel="noopener noreferrer">کانال تلگرام ورتک</a>
+      </div>
+      <p class="footer-legal"><a href="../impressum/" lang="de">Impressum</a><a href="../datenschutz/" lang="de">Datenschutz</a></p>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/war.js?v=47351fc3" defer></script>
+</body>
+</html>

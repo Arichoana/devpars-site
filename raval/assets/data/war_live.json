@@ -1,6 +1,56 @@
 {
- "checked": "2027-01-02T17:19:00+01:00",
+ "checked": "2027-01-02T17:43:00+01:00",
  "entries": [
+  {
+   "sources": [
+    {
+     "name": "دولت آلمان",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
+    },
+    {
+     "name": "تاگس‌شاو، قیمت انرژی",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html"
+    }
+   ],
+   "id": "0102-1745",
+   "time": "2027-01-02T17:45:00+01:00",
+   "title": "بنزین گرون می‌شه؟ از چهارشنبه ۶ ژانویه سقف قیمت میاد",
+   "text": "از چهارشنبه ۶ ژانویه برای {{Super E10}}، {{Super E5}} و دیزل تو کل آلمان یه سقف قیمت هست و هیچ پمپ بنزینی نباید گرون‌تر بفروشه. ولی سقف به قیمت جهانی وصله: اگه نفت به خاطر جنگ گرون بشه، سقف هم بالا می‌ره. پمپ بنزین‌های اتوبان تا ۳۵ سنت برای هر لیتر بیشتر مجازن، پس تا می‌تونی بیرون اتوبان بنزین بزن.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
+  {
+   "sources": [
+    {
+     "name": "تاگس‌شاو، قیمت انرژی",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html"
+    },
+    {
+     "name": "مرکز مصرف‌کننده، {{Verbraucherzentrale}}",
+     "url": "https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/preiserhoehungen-bei-strom-und-gas-was-ist-erlaubt-13201"
+    },
+    {
+     "name": "قانون، § ۴۱ {{EnWG}}",
+     "url": "https://www.gesetze-im-internet.de/enwg_2005/__41.html"
+    },
+    {
+     "name": "قانون، § ۵۵۶ {{BGB}}",
+     "url": "https://www.gesetze-im-internet.de/bgb/__556.html"
+    }
+   ],
+   "id": "0102-1744",
+   "time": "2027-01-02T17:44:00+01:00",
+   "title": "گاز خونه با جنگ گرون می‌شه؟ شرکتت باید از قبل خبر بده",
+   "text": "رئیس شورای کارشناسان اقتصادی آلمان از یه شوک تازه‌ی قیمت انرژی هشدار داده. شرکت گاز یا برقت تو بیشتر قراردادها باید حداقل یک ماه قبل از گرون کردن خبر بده، و تو تا قبل از اون روز می‌تونی فسخ کنی و بری یه شرکت دیگه، پس نامه‌ها و ایمیل‌هاش رو بخون، حتی اگه شبیه تبلیغ باشن. اگه گرمایشت تو {{Nebenkosten}} حساب می‌شه، قرارداد مال صاحبخونه‌ست و گرونی رو معمولا تو حساب سالانه می‌بینی.",
+   "status": "confirmed",
+   "tags": [
+    "de"
+   ],
+   "service": true
+  },
   {
    "sources": [
     {

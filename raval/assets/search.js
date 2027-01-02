@@ -5,7 +5,7 @@
   if (!input || !box || !window.fetch) return;
   document.documentElement.classList.add('has-search-panel');
   var root = document.body.getAttribute('data-root') || './', data = null, loading = null, current = [], failed = false;
-  var STOP = ' ها های هایی ی رو را از به تو در و که با برای یه یک این اون هم می نمی من تا یا اگه اگر چه چی چطور چطوری چگونه ایا کنم کن داره دارم المان be az dar ro ra va man chetor chetori chand mikham der die das und fur ein eine im zu mit ich wie ';
+  var STOP = ' ها های هایی ی ام ات اش رو را از به تو در و که با برای یه یک این اون هم می نمی من تا یا اگه اگر چه چی چطور چطوری چگونه ایا کنم کن داره دارم المان be az dar ro ra va man chetor chetori chand mikham der die das und fur ein eine im zu mit ich wie ';
   // words people type for the same thing; every group works in all directions
   var SAME = ['اجاره کرایه miete ejare ejareh keraye kerayeh', 'صاحبخونه صاحبخانه صابخونه موجر vermieter sahebkhone sabkhone', 'ودیعه رهن کاوتسیون کاوسیون kaution vadie vadiye', 'وونگلد وونگلت wohngeld', 'خونه خانه مسکن wohnung khoone khooneh khone khune khane maskan', 'خانواده فامیل پدر مادر والدین pedar madar valedein khanevade eltern familiennachzug',
     'شغل کار استخدام نیرو job arbeit arbeitsplatz kar shoghl', 'اخراج فسخ لغو کنسل cancel canceled kundigung kundigen ekhraj faskh', 'حقوق دستمزد lohn gehalt hoghoogh hoghugh hoghogh hoquq dastmozd', 'جریمه بوسگلد bussgeld strafe jarime', 'بیمه کرانکن کاسه krankenkasse versicherung bime bimeh',
@@ -14,7 +14,7 @@
     'جاب سنتر جابسنتر بورگرگلد jobcenter burgergeld grundsicherung', 'مدرسه دانشگاه تحصیل schule madrese daneshgah', 'سگ گربه حیوان haustier hund katze sag gorbe', 'گارانتی پس مرجوع widerruf ruckgabe', 'اعتراض شکایت widerspruch eteraz shekayat', 'پلیس کلاهبرداری کلاهبردار polizei betrug', 'خودکشی افسردگی روان زلزورگه',
     'دائم دایم دائمی unbefristet niederlassung niederlassungserlaubnis نیدرلاسونگ daem dayem daemi', 'تابعیت شهروندی einburgerung staatsangehorigkeit staatsburgerschaft tabeiat tabeyat shahrvandi', 'تمدید verlangerung verlangern tamdid',
     'مریض مریضی بیمار بیماری استعلاجی کرانک krank krankmeldung krankschreibung bimari mariz marizi estelaji', 'گواهینامه رانندگی fuhrerschein govahiname govahinameh ranandegi', 'پرستاری پرستار مراقبت سالمند pflege pflegegeld parastari parastar moraghebat',
-    'مهلت فریست frist fristen mohlat', 'نامه brief nameh', 'بیکاری بیکار arbeitslos arbeitslosengeld sperrzeit bikari bikar', 'طلاق جدایی scheidung talagh talaq', 'باردار حامله بارداری زایمان schwanger bardar hamele', 'پول pool pul',
+    'مهلت فریست frist fristen mohlat', 'ارزشیابی ارزیابی هم‌ارزی آنابین زاب anerkennung anabin zab zeugnisbewertung gleichwertigkeit arzeshyabi arzyabi', 'آبی بلوکارت بلو blaue blue bluecard abi', 'نامه brief nameh', 'بیکاری بیکار arbeitslos arbeitslosengeld sperrzeit bikari bikar', 'طلاق جدایی جدا scheidung trennung talagh talaq jodayi', 'مهریه سکه مهر morgengabe brautgabe mehrieh mehriye mahrie', 'دانشجو دانشجویی student studium daneshjoo daneshju daneshjooyi', 'مسدود بلوکه بلاک sperrkonto geblockt masdod', 'باردار حامله بارداری زایمان schwanger bardar hamele', 'پول pool pul',
     'اورژانس اضطراری notruf notfall orjans', 'حواله صرافی havale sarrafi', 'کتک خشونت frauenhaus gewalt', 'لغت دیکشنری worterbuch loghat dictionary', 'پرواز هواپیما flug fluge parvaz havapeyma', 'جنگ حمله بمباران krieg jang hamle', 'استرس اضطراب نگرانی seelsorge telefonseelsorge'].map(function (g) { return norm(g).split(' '); }); // norm: «steuer» is stored as «steur», so the list must be too
 
   function norm(s) {
